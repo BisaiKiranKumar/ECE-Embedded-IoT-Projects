@@ -1,0 +1,90 @@
+
+(rules PCB esp32_mesh_network.dsn
+  (snapAngle 
+    fortyfive_degree
+  )
+  (rule
+    (width 200.0)
+    (clearance 200.0)
+    (clearance 100.0 (type smd_to_turn_gap))
+    (clearance 50.0 (type smd))
+    (clearance 250.0 (type "board_edge"))
+  )
+  (padstack "Via[0-1]_600:300_um"
+    (shape
+      (circle F.Cu 600.0 0.0 0.0)
+    )
+    (shape
+      (circle B.Cu 600.0 0.0 0.0)
+    )
+    (attach off)
+  )
+  (via 
+    "Via[0-1]_600:300_um" "Via[0-1]_600:300_um" default
+  )
+  (viaRule
+    default "Via[0-1]_600:300_um"
+  )
+  (viaRule
+    default "Via[0-1]_600:300_um"
+  )
+  (class default
+    "/Gateway_2/CP_VDD" "/Gateway_2/GND" "/Sensor_Node_3/ACC_SA0" "/Sensor_Node_3/GND" "/Gateway_1/USB_CC2" "/Gateway_1/GND" "/Sensor_Node_3/BAT_P" "unconnected-(U603-~{DCD}-Pad1)"
+    "unconnected-(U603-~{RI}{slash}CLK-Pad2)" "/Gateway_1/USB_DP" "/Gateway_1/USB_DN" "/Gateway_1/CP_VDD" "/Gateway_1/VBUS" "/Gateway_1/USB_VBUS_SENSE" "/Gateway_1/CP_RST" "unconnected-(U603-NC-Pad10)"
+    "unconnected-(U603-~{SUSPEND}-Pad11)" "unconnected-(U603-SUSPEND-Pad12)" "unconnected-(U603-CHREN-Pad13)" "unconnected-(U603-CHR1-Pad14)" "unconnected-(U603-CHR0-Pad15)" "unconnected-(U603-~{WAKEUP}{slash}GPIO.3-Pad16)" "unconnected-(U603-RS485{slash}GPIO.2-Pad17)" "unconnected-(U603-~{RXT}{slash}GPIO.1-Pad18)"
+    "unconnected-(U603-~{TXT}{slash}GPIO.0-Pad19)" "unconnected-(U603-GPIO.6-Pad20)" "unconnected-(U603-GPIO.5-Pad21)" "unconnected-(U603-GPIO.4-Pad22)" "unconnected-(U603-~{CTS}-Pad23)" "unconnected-(U603-~{RTS}-Pad24)" "/Gateway_1/UART_TX" "/Gateway_1/UART_RX"
+    "unconnected-(U603-~{DSR}-Pad27)" "unconnected-(U603-~{DTR}-Pad28)" "/Sensor_Node_4/3V3" "/Sensor_Node_4/EN_NODE" "/Sensor_Node_1/EN_NODE" "/Sensor_Node_1/GND" "/Sensor_Node_2/BAT_P" "/Sensor_Node_2/SW_BOOST"
+    "/Sensor_Node_2/3V3" "/Sensor_Node_2/GND" "/Sensor_Node_2/UART_TX" "/Sensor_Node_2/UART_RX" "/Gateway_1/3V3" "/Gateway_1/EN_GW" "unconnected-(U602-SENSOR_VP-Pad4)" "unconnected-(U602-SENSOR_VN-Pad5)"
+    "unconnected-(U602-IO34-Pad6)" "unconnected-(U602-IO35-Pad7)" "unconnected-(U602-IO32-Pad8)" "unconnected-(U602-IO33-Pad9)" "unconnected-(U602-IO25-Pad10)" "unconnected-(U602-IO26-Pad11)" "unconnected-(U602-IO27-Pad12)" "unconnected-(U602-IO14-Pad13)"
+    "unconnected-(U602-IO12-Pad14)" "unconnected-(U602-IO13-Pad16)" "unconnected-(U602-NC-Pad17)" "unconnected-(U602-NC-Pad18)" "unconnected-(U602-NC-Pad19)" "unconnected-(U602-NC-Pad20)" "unconnected-(U602-NC-Pad21)" "unconnected-(U602-NC-Pad22)"
+    "unconnected-(U602-IO15-Pad23)" "/Gateway_1/STATUS_LED" "/Gateway_1/BOOT_GW" "/Gateway_1/LINK_LED" "unconnected-(U602-IO16-Pad27)" "unconnected-(U602-IO17-Pad28)" "unconnected-(U602-IO5-Pad29)" "unconnected-(U602-IO18-Pad30)"
+    "unconnected-(U602-IO19-Pad31)" "unconnected-(U602-NC-Pad32)" "unconnected-(U602-IO21-Pad33)" "unconnected-(U602-IO22-Pad36)" "unconnected-(U602-IO23-Pad37)" "/Sensor_Node_3/3V3" "/Sensor_Node_2/I2C_SCL" "unconnected-(U205-ALERT-Pad3)"
+    "/Sensor_Node_2/SENSOR_3V3" "/Sensor_Node_2/I2C_SDA" "/Gateway_2/EN_GW" "/Sensor_Node_1/SENSOR_3V3" "/Sensor_Node_1/I2C_SCL" "/Sensor_Node_5/SENSOR_3V3" "/Sensor_Node_5/GND" "/Sensor_Node_4/BAT_P"
+    "/Sensor_Node_4/GND" "/Sensor_Node_1/3V3" "/Sensor_Node_5/3V3" "/Gateway_2/VBUS" "/Sensor_Node_1/I2C_SDA" "/Sensor_Node_1/BAT_P" "/Sensor_Node_5/BAT_P" "/Sensor_Node_1/FB_BOOST"
+    "/Sensor_Node_3/SENSOR_3V3" "/Sensor_Node_3/I2C_SDA" "/Sensor_Node_4/ACC_SA0" "/Sensor_Node_1/SW_BOOST" "/Sensor_Node_5/I2C_SDA" "unconnected-(U306-NC-Pad2)" "unconnected-(U306-NC-Pad3)" "/Sensor_Node_3/I2C_SCL"
+    "unconnected-(U306-INT2-Pad9)" "/Sensor_Node_3/VIB_INT" "unconnected-(U306-ADC3-Pad13)" "unconnected-(U306-ADC2-Pad15)" "unconnected-(U306-ADC1-Pad16)" "/Gateway_2/3V3" "unconnected-(U506-NC-Pad2)" "unconnected-(U506-NC-Pad3)"
+    "/Sensor_Node_5/I2C_SCL" "/Sensor_Node_5/ACC_SA0" "unconnected-(U506-INT2-Pad9)" "/Sensor_Node_5/VIB_INT" "unconnected-(U506-ADC3-Pad13)" "unconnected-(U506-ADC2-Pad15)" "unconnected-(U506-ADC1-Pad16)" "/Sensor_Node_3/EN_NODE"
+    "/Gateway_2/PWR_LED_A" "/Gateway_1/PWR_LED_A" "/Sensor_Node_4/SW_CT" "/Sensor_Node_1/ACC_SA0" "/Gateway_1/SW_BUCK" "unconnected-(U601-PG-Pad8)" "/Sensor_Node_5/SW_BOOST" "/Sensor_Node_4/FB_BOOST"
+    "/Gateway_2/BOOT_GW" "/Sensor_Node_3/BOOT_NODE" "/Sensor_Node_5/EN_NODE" "unconnected-(U504-SENSOR_VP-Pad4)" "unconnected-(U504-SENSOR_VN-Pad5)" "unconnected-(U504-IO34-Pad6)" "unconnected-(U504-IO35-Pad7)" "unconnected-(U504-IO32-Pad8)"
+    "unconnected-(U504-IO33-Pad9)" "unconnected-(U504-IO25-Pad10)" "unconnected-(U504-IO26-Pad11)" "/Sensor_Node_5/PIR_OUT" "unconnected-(U504-IO14-Pad13)" "unconnected-(U504-IO12-Pad14)" "unconnected-(U504-IO13-Pad16)" "unconnected-(U504-NC-Pad17)"
+    "unconnected-(U504-NC-Pad18)" "unconnected-(U504-NC-Pad19)" "unconnected-(U504-NC-Pad20)" "unconnected-(U504-NC-Pad21)" "unconnected-(U504-NC-Pad22)" "unconnected-(U504-IO15-Pad23)" "unconnected-(U504-IO2-Pad24)" "/Sensor_Node_5/BOOT_NODE"
+    "unconnected-(U504-IO16-Pad27)" "unconnected-(U504-IO17-Pad28)" "unconnected-(U504-IO5-Pad29)" "unconnected-(U504-IO18-Pad30)" "unconnected-(U504-IO19-Pad31)" "unconnected-(U504-NC-Pad32)" "/Sensor_Node_5/UART_RX" "/Sensor_Node_5/UART_TX"
+    "/Sensor_Node_5/SENSOR_PWR_EN" "/Sensor_Node_2/PIR_OUT" "/Gateway_2/LINK_LED_A" "/Sensor_Node_4/PIR_OUT" "/Gateway_2/USB_VBUS_SENSE" "/Sensor_Node_1/UART_TX" "/Sensor_Node_1/UART_RX" "/Sensor_Node_3/PIR_OUT"
+    "/Sensor_Node_2/FB_BOOST" "/Gateway_1/USB_CC1" "unconnected-(U304-SENSOR_VP-Pad4)" "unconnected-(U304-SENSOR_VN-Pad5)" "unconnected-(U304-IO34-Pad6)" "unconnected-(U304-IO35-Pad7)" "unconnected-(U304-IO32-Pad8)" "unconnected-(U304-IO33-Pad9)"
+    "unconnected-(U304-IO25-Pad10)" "unconnected-(U304-IO26-Pad11)" "unconnected-(U304-IO14-Pad13)" "unconnected-(U304-IO12-Pad14)" "unconnected-(U304-IO13-Pad16)" "unconnected-(U304-NC-Pad17)" "unconnected-(U304-NC-Pad18)" "unconnected-(U304-NC-Pad19)"
+    "unconnected-(U304-NC-Pad20)" "unconnected-(U304-NC-Pad21)" "unconnected-(U304-NC-Pad22)" "unconnected-(U304-IO15-Pad23)" "unconnected-(U304-IO2-Pad24)" "unconnected-(U304-IO16-Pad27)" "unconnected-(U304-IO17-Pad28)" "unconnected-(U304-IO5-Pad29)"
+    "unconnected-(U304-IO18-Pad30)" "unconnected-(U304-IO19-Pad31)" "unconnected-(U304-NC-Pad32)" "/Sensor_Node_3/UART_RX" "/Sensor_Node_3/UART_TX" "/Sensor_Node_3/SENSOR_PWR_EN" "/Sensor_Node_2/SENSOR_PWR_EN" "/Sensor_Node_2/SW_CT"
+    "/Sensor_Node_3/FB_BOOST" "/Sensor_Node_4/SENSOR_PWR_EN" "/Sensor_Node_4/SENSOR_3V3" "unconnected-(U703-~{DCD}-Pad1)" "unconnected-(U703-~{RI}{slash}CLK-Pad2)" "/Gateway_2/USB_DP" "/Gateway_2/USB_DN" "/Gateway_2/CP_RST"
+    "unconnected-(U703-NC-Pad10)" "unconnected-(U703-~{SUSPEND}-Pad11)" "unconnected-(U703-SUSPEND-Pad12)" "unconnected-(U703-CHREN-Pad13)" "unconnected-(U703-CHR1-Pad14)" "unconnected-(U703-CHR0-Pad15)" "unconnected-(U703-~{WAKEUP}{slash}GPIO.3-Pad16)" "unconnected-(U703-RS485{slash}GPIO.2-Pad17)"
+    "unconnected-(U703-~{RXT}{slash}GPIO.1-Pad18)" "unconnected-(U703-~{TXT}{slash}GPIO.0-Pad19)" "unconnected-(U703-GPIO.6-Pad20)" "unconnected-(U703-GPIO.5-Pad21)" "unconnected-(U703-GPIO.4-Pad22)" "unconnected-(U703-~{CTS}-Pad23)" "unconnected-(U703-~{RTS}-Pad24)" "/Gateway_2/UART_TX"
+    "/Gateway_2/UART_RX" "unconnected-(U703-~{DSR}-Pad27)" "unconnected-(U703-~{DTR}-Pad28)" "/Sensor_Node_3/SW_CT" "/Sensor_Node_4/SW_BOOST" "/Sensor_Node_3/SW_BOOST" "/Gateway_2/SW_BUCK" "/Sensor_Node_5/SW_CT"
+    "/Sensor_Node_2/ACC_SA0" "/Gateway_2/LINK_LED" "unconnected-(U104-SENSOR_VP-Pad4)" "unconnected-(U104-SENSOR_VN-Pad5)" "unconnected-(U104-IO34-Pad6)" "unconnected-(U104-IO35-Pad7)" "unconnected-(U104-IO32-Pad8)" "unconnected-(U104-IO33-Pad9)"
+    "unconnected-(U104-IO25-Pad10)" "unconnected-(U104-IO26-Pad11)" "/Sensor_Node_1/PIR_OUT" "unconnected-(U104-IO14-Pad13)" "unconnected-(U104-IO12-Pad14)" "unconnected-(U104-IO13-Pad16)" "unconnected-(U104-NC-Pad17)" "unconnected-(U104-NC-Pad18)"
+    "unconnected-(U104-NC-Pad19)" "unconnected-(U104-NC-Pad20)" "unconnected-(U104-NC-Pad21)" "unconnected-(U104-NC-Pad22)" "unconnected-(U104-IO15-Pad23)" "unconnected-(U104-IO2-Pad24)" "/Sensor_Node_1/BOOT_NODE" "/Sensor_Node_1/VIB_INT"
+    "unconnected-(U104-IO16-Pad27)" "unconnected-(U104-IO17-Pad28)" "unconnected-(U104-IO5-Pad29)" "unconnected-(U104-IO18-Pad30)" "unconnected-(U104-IO19-Pad31)" "unconnected-(U104-NC-Pad32)" "/Sensor_Node_1/SENSOR_PWR_EN" "unconnected-(U404-SENSOR_VP-Pad4)"
+    "unconnected-(U404-SENSOR_VN-Pad5)" "unconnected-(U404-IO34-Pad6)" "unconnected-(U404-IO35-Pad7)" "unconnected-(U404-IO32-Pad8)" "unconnected-(U404-IO33-Pad9)" "unconnected-(U404-IO25-Pad10)" "unconnected-(U404-IO26-Pad11)" "unconnected-(U404-IO14-Pad13)"
+    "unconnected-(U404-IO12-Pad14)" "unconnected-(U404-IO13-Pad16)" "unconnected-(U404-NC-Pad17)" "unconnected-(U404-NC-Pad18)" "unconnected-(U404-NC-Pad19)" "unconnected-(U404-NC-Pad20)" "unconnected-(U404-NC-Pad21)" "unconnected-(U404-NC-Pad22)"
+    "unconnected-(U404-IO15-Pad23)" "unconnected-(U404-IO2-Pad24)" "/Sensor_Node_4/BOOT_NODE" "/Sensor_Node_4/VIB_INT" "unconnected-(U404-IO16-Pad27)" "unconnected-(U404-IO17-Pad28)" "unconnected-(U404-IO5-Pad29)" "unconnected-(U404-IO18-Pad30)"
+    "unconnected-(U404-IO19-Pad31)" "unconnected-(U404-NC-Pad32)" "/Sensor_Node_4/I2C_SDA" "/Sensor_Node_4/UART_RX" "/Sensor_Node_4/UART_TX" "/Sensor_Node_4/I2C_SCL" "/Sensor_Node_5/FB_BOOST" "unconnected-(U305-ALERT-Pad3)"
+    "unconnected-(U702-SENSOR_VP-Pad4)" "unconnected-(U702-SENSOR_VN-Pad5)" "unconnected-(U702-IO34-Pad6)" "unconnected-(U702-IO35-Pad7)" "unconnected-(U702-IO32-Pad8)" "unconnected-(U702-IO33-Pad9)" "unconnected-(U702-IO25-Pad10)" "unconnected-(U702-IO26-Pad11)"
+    "unconnected-(U702-IO27-Pad12)" "unconnected-(U702-IO14-Pad13)" "unconnected-(U702-IO12-Pad14)" "unconnected-(U702-IO13-Pad16)" "unconnected-(U702-NC-Pad17)" "unconnected-(U702-NC-Pad18)" "unconnected-(U702-NC-Pad19)" "unconnected-(U702-NC-Pad20)"
+    "unconnected-(U702-NC-Pad21)" "unconnected-(U702-NC-Pad22)" "unconnected-(U702-IO15-Pad23)" "/Gateway_2/STATUS_LED" "unconnected-(U702-IO16-Pad27)" "unconnected-(U702-IO17-Pad28)" "unconnected-(U702-IO5-Pad29)" "unconnected-(U702-IO18-Pad30)"
+    "unconnected-(U702-IO19-Pad31)" "unconnected-(U702-NC-Pad32)" "unconnected-(U702-IO21-Pad33)" "unconnected-(U702-IO22-Pad36)" "unconnected-(U702-IO23-Pad37)" "/Gateway_2/USB_CC1" "unconnected-(J701-SBU1-PadA8)" "/Gateway_2/USB_CC2"
+    "unconnected-(J701-SBU2-PadB8)" "/Gateway_1/LINK_LED_A" "unconnected-(U701-PG-Pad8)" "/Sensor_Node_2/EN_NODE" "unconnected-(U204-SENSOR_VP-Pad4)" "unconnected-(U204-SENSOR_VN-Pad5)" "unconnected-(U204-IO34-Pad6)" "unconnected-(U204-IO35-Pad7)"
+    "unconnected-(U204-IO32-Pad8)" "unconnected-(U204-IO33-Pad9)" "unconnected-(U204-IO25-Pad10)" "unconnected-(U204-IO26-Pad11)" "unconnected-(U204-IO14-Pad13)" "unconnected-(U204-IO12-Pad14)" "unconnected-(U204-IO13-Pad16)" "unconnected-(U204-NC-Pad17)"
+    "unconnected-(U204-NC-Pad18)" "unconnected-(U204-NC-Pad19)" "unconnected-(U204-NC-Pad20)" "unconnected-(U204-NC-Pad21)" "unconnected-(U204-NC-Pad22)" "unconnected-(U204-IO15-Pad23)" "unconnected-(U204-IO2-Pad24)" "/Sensor_Node_2/BOOT_NODE"
+    "/Sensor_Node_2/VIB_INT" "unconnected-(U204-IO16-Pad27)" "unconnected-(U204-IO17-Pad28)" "unconnected-(U204-IO5-Pad29)" "unconnected-(U204-IO18-Pad30)" "unconnected-(U204-IO19-Pad31)" "unconnected-(U204-NC-Pad32)" "unconnected-(J601-SBU1-PadA8)"
+    "unconnected-(J601-SBU2-PadB8)" "/Sensor_Node_1/SW_CT" "/Gateway_1/STATUS_LED_A" "unconnected-(U406-NC-Pad2)" "unconnected-(U406-NC-Pad3)" "unconnected-(U406-INT2-Pad9)" "unconnected-(U406-ADC3-Pad13)" "unconnected-(U406-ADC2-Pad15)"
+    "unconnected-(U406-ADC1-Pad16)" "/Gateway_2/STATUS_LED_A" "unconnected-(U405-ALERT-Pad3)" "unconnected-(U106-NC-Pad2)" "unconnected-(U106-NC-Pad3)" "unconnected-(U106-INT2-Pad9)" "unconnected-(U106-ADC3-Pad13)" "unconnected-(U106-ADC2-Pad15)"
+    "unconnected-(U106-ADC1-Pad16)" "unconnected-(U505-ALERT-Pad3)" "unconnected-(U206-NC-Pad2)" "unconnected-(U206-NC-Pad3)" "unconnected-(U206-INT2-Pad9)" "unconnected-(U206-ADC3-Pad13)" "unconnected-(U206-ADC2-Pad15)" "unconnected-(U206-ADC1-Pad16)"
+    "unconnected-(U105-ALERT-Pad3)"
+    (clearance_class default)
+    (via_rule default)
+    (rule
+      (width 200.0)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+)

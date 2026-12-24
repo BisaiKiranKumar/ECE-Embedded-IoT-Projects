@@ -1,0 +1,3039 @@
+2026-12-22 06:30:51.524 +00:00 | DEBUG    | circuit_synth.core.power_net_registry:_discover_power_symbols:55 - Discovering power symbols from KiCad library...
+2026-12-22 06:30:51.524 +00:00 | DEBUG    | circuit_synth.core.power_net_registry:_find_power_library:124 - Found power library at: /usr/share/kicad/symbols/power.kicad_sym
+2026-12-22 06:30:51.524 +00:00 | DEBUG    | circuit_synth.core.power_net_registry:_discover_power_symbols:85 - Discovered 631 power symbol mappings
+2026-12-22 06:30:51.649 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '3V3' -> power:+3V3
+2026-12-22 06:30:51.649 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.649 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.649 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.649 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.675 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '3V3' -> power:+3V3
+2026-12-22 06:30:51.675 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.675 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.677 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '3V3' -> power:+3V3
+2026-12-22 06:30:51.677 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.678 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '3V3' -> power:+3V3
+2026-12-22 06:30:51.678 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.680 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '3V3' -> power:+3V3
+2026-12-22 06:30:51.680 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.681 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '3V3' -> power:+3V3
+2026-12-22 06:30:51.681 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.733 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.733 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '3V3' -> power:+3V3
+2026-12-22 06:30:51.743 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.743 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '+5V' -> power:+5V
+2026-12-22 06:30:51.745 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '+5V' -> power:+5V
+2026-12-22 06:30:51.745 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.746 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '+5V' -> power:+5V
+2026-12-22 06:30:51.746 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.764 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '+5V' -> power:+5V
+2026-12-22 06:30:51.764 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '3V3' -> power:+3V3
+2026-12-22 06:30:51.764 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.766 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '+5V' -> power:+5V
+2026-12-22 06:30:51.766 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.768 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '3V3' -> power:+3V3
+2026-12-22 06:30:51.768 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.769 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '3V3' -> power:+3V3
+2026-12-22 06:30:51.769 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.781 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '+5V' -> power:+5V
+2026-12-22 06:30:51.789 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.792 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.794 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '+5V' -> power:+5V
+2026-12-22 06:30:51.797 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.893 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '+5V' -> power:+5V
+2026-12-22 06:30:51.893 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.939 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '3V3' -> power:+3V3
+2026-12-22 06:30:51.939 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.939 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:30:51.940 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '3V3' -> power:+3V3
+2026-12-22 06:30:51.941 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '3V3' -> power:+3V3
+2026-12-22 06:30:51.941 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+
+🔍 WRITER_INIT: Circuit='esp32_smart_plug'
+🔍 WRITER_INIT:   Hierarchical path=['cd6f48d9-edef-41da-875d-d283752e82b0']
+🔍 WRITER_INIT:   Self UUID=cd6f48d9-edef-41da-875d-d283752e82b0
+🔍 WRITER_INIT:   Root UUID (path[0])=cd6f48d9-edef-41da-875d-d283752e82b0
+
+🔍 WRITER_INIT: Circuit='mcu'
+🔍 WRITER_INIT:   Hierarchical path=['cd6f48d9-edef-41da-875d-d283752e82b0', '306f912b-70ff-4af6-b73e-0265d318d041']
+🔍 WRITER_INIT:   Self UUID=e64edbc0-fd2e-4d1d-892a-4b9e53808186
+🔍 WRITER_INIT:   Root UUID (path[0])=cd6f48d9-edef-41da-875d-d283752e82b0
+2026-12-22 06:30:51,968 - WARNING - circuit_synth.kicad.core.symbol_cache - KICAD_SYMBOL_DIR not set or invalid, trying default paths
+2026-12-22 06:30:51,975 - WARNING - circuit_synth.kicad.core.symbol_cache - KICAD_SYMBOL_DIR not set or invalid, trying default paths
+2026-12-22 06:30:52,079 - WARNING - circuit_synth.kicad.core.symbol_cache - KICAD_SYMBOL_DIR not set or invalid, trying default paths
+2026-12-22 06:30:52,084 - WARNING - circuit_synth.kicad.core.symbol_cache - KICAD_SYMBOL_DIR not set or invalid, trying default paths
+Processing 1 main shapes
+Processing 39 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -35.56 -> -41.15 (offset=0.508)
+    Pin bounds: (-1.91, -43.05) to (1.91, -31.12)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -14.60) to (20.07, -10.79)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -17.14) to (20.07, -13.34)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -19.69) to (20.07, -15.88)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 8.26) to (20.07, 12.06)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 13.34) to (20.07, 17.14)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -35.56 -> -41.15 (offset=0.508)
+    Pin bounds: (-1.91, -43.05) to (1.91, -31.12)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 10.79) to (20.07, 14.60)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -12.70 -> -15.62 (offset=0.508)
+    Pin bounds: (-17.53, -6.99) to (-8.26, -3.17)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -12.70 -> -15.62 (offset=0.508)
+    Pin bounds: (-17.53, -9.53) to (-8.26, -5.71)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -12.70 -> -15.62 (offset=0.508)
+    Pin bounds: (-17.53, -14.60) to (-8.26, -10.79)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 35.56 -> 41.15 (offset=0.508)
+    Pin bounds: (-1.91, 31.12) to (1.91, 43.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -12.70 -> -15.62 (offset=0.508)
+    Pin bounds: (-17.53, -12.06) to (-8.26, -8.26)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -12.70 -> -15.62 (offset=0.508)
+    Pin bounds: (-17.53, -1.91) to (-8.26, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -12.70 -> -15.62 (offset=0.508)
+    Pin bounds: (-17.53, -4.45) to (-8.26, -0.64)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 5.71) to (20.07, 9.53)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 23.49) to (20.07, 27.30)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 28.57) to (20.07, 32.38)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 18.41) to (20.07, 22.23)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 3.17) to (20.07, 6.99)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 0.64) to (20.07, 4.45)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 15.88) to (20.07, 19.69)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -15.24 -> -18.16 (offset=0.508)
+    Pin bounds: (-20.07, 28.57) to (-10.79, 32.38)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -1.91) to (20.07, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -4.45) to (20.07, -0.63)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -12.70 -> -15.62 (offset=0.508)
+    Pin bounds: (-17.53, -29.85) to (-8.26, -26.04)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -6.99) to (20.07, -3.17)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 20.95) to (20.07, 24.77)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 26.04) to (20.07, 29.85)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -9.53) to (20.07, -5.71)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -12.06) to (20.07, -8.26)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -35.56 -> -41.15 (offset=0.508)
+    Pin bounds: (-1.91, -43.05) to (1.91, -31.12)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -35.56 -> -41.15 (offset=0.508)
+    Pin bounds: (-1.91, -43.05) to (1.91, -31.12)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -15.24 -> -18.16 (offset=0.508)
+    Pin bounds: (-20.07, 23.49) to (-10.79, 27.30)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -15.24 -> -18.16 (offset=0.508)
+    Pin bounds: (-20.07, 20.95) to (-10.79, 24.77)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -27.30) to (20.07, -23.49)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -29.85) to (20.07, -26.04)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -22.23) to (20.07, -18.41)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -24.77) to (20.07, -20.95)
+After geometry processing: (-20.07, -43.05) to (20.07, 43.05)
+  Width: 40.13, Height: 86.11
+FINAL BBOX: (-20.32, -54.51) to (20.32, 58.84)
+  Width: 40.64, Height: 113.35
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 4 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -8.00 (offset=0.508)
+    Pin bounds: (-9.91, -1.91) to (-0.64, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 5.08 -> 8.00 (offset=0.508)
+    Pin bounds: (0.64, -1.91) to (9.91, 1.91)
+After geometry processing: (-9.91, -1.91) to (9.91, 3.05)
+  Width: 19.81, Height: 4.95
+FINAL BBOX: (-10.16, -9.70) to (10.16, 15.84)
+  Width: 20.32, Height: 25.54
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 4 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -8.00 (offset=0.508)
+    Pin bounds: (-9.91, -1.91) to (-0.64, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 5.08 -> 8.00 (offset=0.508)
+    Pin bounds: (0.64, -1.91) to (9.91, 1.91)
+After geometry processing: (-9.91, -1.91) to (9.91, 3.05)
+  Width: 19.81, Height: 4.95
+FINAL BBOX: (-10.16, -9.70) to (10.16, 15.84)
+  Width: 20.32, Height: 25.54
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 5 main shapes
+Processing 4 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, 0.64) to (0.64, 4.45)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, -1.91) to (0.64, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, -4.45) to (0.64, -0.64)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, -6.99) to (0.64, -3.17)
+After geometry processing: (-8.64, -6.99) to (1.27, 4.45)
+  Width: 9.91, Height: 11.43
+FINAL BBOX: (-8.89, -14.78) to (1.52, 17.24)
+  Width: 10.41, Height: 32.02
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+2026-12-22 06:30:52,490 - WARNING - circuit_synth.kicad.core.symbol_cache - KICAD_SYMBOL_DIR not set or invalid, trying default paths
+Processing 1 main shapes
+Processing 39 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -35.56 -> -41.15 (offset=0.508)
+    Pin bounds: (-1.91, -43.05) to (1.91, -31.12)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -14.60) to (20.07, -10.79)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -17.14) to (20.07, -13.34)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -19.69) to (20.07, -15.88)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 8.26) to (20.07, 12.06)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 13.34) to (20.07, 17.14)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -35.56 -> -41.15 (offset=0.508)
+    Pin bounds: (-1.91, -43.05) to (1.91, -31.12)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 10.79) to (20.07, 14.60)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -12.70 -> -15.62 (offset=0.508)
+    Pin bounds: (-17.53, -6.99) to (-8.26, -3.17)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -12.70 -> -15.62 (offset=0.508)
+    Pin bounds: (-17.53, -9.53) to (-8.26, -5.71)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -12.70 -> -15.62 (offset=0.508)
+    Pin bounds: (-17.53, -14.60) to (-8.26, -10.79)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 35.56 -> 41.15 (offset=0.508)
+    Pin bounds: (-1.91, 31.12) to (1.91, 43.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -12.70 -> -15.62 (offset=0.508)
+    Pin bounds: (-17.53, -12.06) to (-8.26, -8.26)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -12.70 -> -15.62 (offset=0.508)
+    Pin bounds: (-17.53, -1.91) to (-8.26, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -12.70 -> -15.62 (offset=0.508)
+    Pin bounds: (-17.53, -4.45) to (-8.26, -0.64)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 5.71) to (20.07, 9.53)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 23.49) to (20.07, 27.30)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 28.57) to (20.07, 32.38)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 18.41) to (20.07, 22.23)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 3.17) to (20.07, 6.99)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 0.64) to (20.07, 4.45)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 15.88) to (20.07, 19.69)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -15.24 -> -18.16 (offset=0.508)
+    Pin bounds: (-20.07, 28.57) to (-10.79, 32.38)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -1.91) to (20.07, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -4.45) to (20.07, -0.63)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -12.70 -> -15.62 (offset=0.508)
+    Pin bounds: (-17.53, -29.85) to (-8.26, -26.04)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -6.99) to (20.07, -3.17)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 20.95) to (20.07, 24.77)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, 26.04) to (20.07, 29.85)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -9.53) to (20.07, -5.71)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -12.06) to (20.07, -8.26)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -35.56 -> -41.15 (offset=0.508)
+    Pin bounds: (-1.91, -43.05) to (1.91, -31.12)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -35.56 -> -41.15 (offset=0.508)
+    Pin bounds: (-1.91, -43.05) to (1.91, -31.12)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -15.24 -> -18.16 (offset=0.508)
+    Pin bounds: (-20.07, 23.49) to (-10.79, 27.30)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -15.24 -> -18.16 (offset=0.508)
+    Pin bounds: (-20.07, 20.95) to (-10.79, 24.77)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -27.30) to (20.07, -23.49)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -29.85) to (20.07, -26.04)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -22.23) to (20.07, -18.41)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 15.24 -> 18.16 (offset=0.508)
+    Pin bounds: (10.79, -24.77) to (20.07, -20.95)
+After geometry processing: (-20.07, -43.05) to (20.07, 43.05)
+  Width: 40.13, Height: 86.11
+FINAL BBOX: (-20.32, -54.51) to (20.32, 58.84)
+  Width: 40.64, Height: 113.35
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 4 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -8.00 (offset=0.508)
+    Pin bounds: (-9.91, -1.91) to (-0.64, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 5.08 -> 8.00 (offset=0.508)
+    Pin bounds: (0.64, -1.91) to (9.91, 1.91)
+After geometry processing: (-9.91, -1.91) to (9.91, 3.05)
+  Width: 19.81, Height: 4.95
+FINAL BBOX: (-10.16, -9.70) to (10.16, 15.84)
+  Width: 20.32, Height: 25.54
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 4 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -8.00 (offset=0.508)
+    Pin bounds: (-9.91, -1.91) to (-0.64, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 5.08 -> 8.00 (offset=0.508)
+    Pin bounds: (0.64, -1.91) to (9.91, 1.91)
+After geometry processing: (-9.91, -1.91) to (9.91, 3.05)
+  Width: 19.81, Height: 4.95
+FINAL BBOX: (-10.16, -9.70) to (10.16, 15.84)
+  Width: 20.32, Height: 25.54
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 5 main shapes
+Processing 4 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, 0.64) to (0.64, 4.45)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, -1.91) to (0.64, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, -4.45) to (0.64, -0.64)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, -6.99) to (0.64, -3.17)
+After geometry processing: (-8.64, -6.99) to (1.27, 4.45)
+  Width: 9.91, Height: 11.43
+FINAL BBOX: (-8.89, -14.78) to (1.52, 17.24)
+  Width: 10.41, Height: 32.02
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+
+🔍 WRITER_INIT: Circuit='power_supply'
+🔍 WRITER_INIT:   Hierarchical path=['cd6f48d9-edef-41da-875d-d283752e82b0', 'c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f']
+🔍 WRITER_INIT:   Self UUID=49197478-e9b9-487f-97cb-04cb9278fb1f
+🔍 WRITER_INIT:   Root UUID (path[0])=cd6f48d9-edef-41da-875d-d283752e82b0
+2026-12-22 06:30:55,407 - WARNING - circuit_synth.kicad.core.symbol_cache - KICAD_SYMBOL_DIR not set or invalid, trying default paths
+2026-12-22 06:30:55,415 - WARNING - circuit_synth.kicad.core.symbol_cache - KICAD_SYMBOL_DIR not set or invalid, trying default paths
+Processing 14 main shapes
+Processing 4 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, 0.64) to (-5.71, 4.45)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, -4.45) to (-5.71, -0.64)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, -4.45) to (14.99, -0.63)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, 0.64) to (14.99, 4.45)
+After geometry processing: (-14.99, -4.45) to (14.99, 4.45)
+  Width: 29.97, Height: 8.89
+FINAL BBOX: (-15.24, -12.24) to (15.24, 17.24)
+  Width: 30.48, Height: 29.48
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 4 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.29, -11.05) to (2.29, 11.05)
+  Width: 4.57, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 3 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -7.62 -> -13.21 (offset=0.508)
+    Pin bounds: (-1.91, -15.11) to (1.91, -3.17)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 7.62 -> 10.54 (offset=0.508)
+    Pin bounds: (3.17, -1.91) to (12.45, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -7.62 -> -10.54 (offset=0.508)
+    Pin bounds: (-12.45, -1.91) to (-3.17, 1.91)
+After geometry processing: (-12.45, -15.11) to (12.45, 1.91)
+  Width: 24.89, Height: 17.02
+FINAL BBOX: (-12.70, -22.91) to (12.70, 14.70)
+  Width: 25.40, Height: 37.61
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 4 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.29, -11.05) to (2.29, 11.05)
+  Width: 4.57, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 14 main shapes
+Processing 4 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, 0.64) to (-5.71, 4.45)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, -4.45) to (-5.71, -0.64)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, -4.45) to (14.99, -0.63)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, 0.64) to (14.99, 4.45)
+After geometry processing: (-14.99, -4.45) to (14.99, 4.45)
+  Width: 29.97, Height: 8.89
+FINAL BBOX: (-15.24, -12.24) to (15.24, 17.24)
+  Width: 30.48, Height: 29.48
+==================================================
+
+Processing 4 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.29, -11.05) to (2.29, 11.05)
+  Width: 4.57, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 3 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -7.62 -> -13.21 (offset=0.508)
+    Pin bounds: (-1.91, -15.11) to (1.91, -3.17)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 7.62 -> 10.54 (offset=0.508)
+    Pin bounds: (3.17, -1.91) to (12.45, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -7.62 -> -10.54 (offset=0.508)
+    Pin bounds: (-12.45, -1.91) to (-3.17, 1.91)
+After geometry processing: (-12.45, -15.11) to (12.45, 1.91)
+  Width: 24.89, Height: 17.02
+FINAL BBOX: (-12.70, -22.91) to (12.70, 14.70)
+  Width: 25.40, Height: 37.61
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 4 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.29, -11.05) to (2.29, 11.05)
+  Width: 4.57, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+
+🔍 WRITER_INIT: Circuit='relay_control'
+🔍 WRITER_INIT:   Hierarchical path=['cd6f48d9-edef-41da-875d-d283752e82b0', '884fbca1-cc42-4063-8f38-4c3c82d23701']
+🔍 WRITER_INIT:   Self UUID=e34e7faa-2c9e-4309-8eea-0f3e83486d30
+🔍 WRITER_INIT:   Root UUID (path[0])=cd6f48d9-edef-41da-875d-d283752e82b0
+2026-12-22 06:30:57,279 - WARNING - circuit_synth.kicad.core.symbol_cache - KICAD_SYMBOL_DIR not set or invalid, trying default paths
+2026-12-22 06:30:57,296 - WARNING - circuit_synth.kicad.core.symbol_cache - KICAD_SYMBOL_DIR not set or invalid, trying default paths
+Processing 14 main shapes
+Processing 5 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -7.62 -> -13.21 (offset=0.508)
+    Pin bounds: (3.17, -15.11) to (6.99, -3.17)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -7.62 -> -13.21 (offset=0.508)
+    Pin bounds: (-6.99, -15.11) to (-3.17, -3.17)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 7.62 -> 13.21 (offset=0.508)
+    Pin bounds: (5.71, 3.17) to (9.53, 15.11)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 7.62 -> 13.21 (offset=0.508)
+    Pin bounds: (0.63, 3.17) to (4.45, 15.11)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 7.62 -> 13.21 (offset=0.508)
+    Pin bounds: (-6.99, 3.17) to (-3.17, 15.11)
+After geometry processing: (-10.16, -15.11) to (10.16, 15.11)
+  Width: 20.32, Height: 30.23
+FINAL BBOX: (-10.41, -22.91) to (10.41, 27.91)
+  Width: 20.83, Height: 50.81
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 6 main shapes
+Processing 3 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -5.08 -> -10.67 (offset=0.508)
+    Pin bounds: (0.64, -12.57) to (4.45, -0.64)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -5.46 (offset=0.508)
+    Pin bounds: (-7.37, -1.91) to (1.91, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 5.08 -> 10.67 (offset=0.508)
+    Pin bounds: (0.63, 0.64) to (4.45, 12.57)
+After geometry processing: (-7.37, -12.57) to (4.45, 12.57)
+  Width: 11.81, Height: 25.15
+FINAL BBOX: (-7.62, -20.37) to (4.70, 25.37)
+  Width: 12.32, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -3.81 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, -1.91) to (0.64, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 3.81 -> 6.73 (offset=0.508)
+    Pin bounds: (-0.64, -1.91) to (8.64, 1.91)
+After geometry processing: (-8.64, -1.91) to (8.64, 1.91)
+  Width: 17.27, Height: 3.81
+FINAL BBOX: (-8.89, -9.70) to (8.89, 14.70)
+  Width: 17.78, Height: 24.40
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 5 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -3.81 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, -1.91) to (0.64, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 3.81 -> 6.73 (offset=0.508)
+    Pin bounds: (-0.64, -1.91) to (8.64, 1.91)
+After geometry processing: (-8.64, -2.29) to (8.64, 1.91)
+  Width: 17.27, Height: 4.19
+FINAL BBOX: (-8.89, -10.08) to (8.89, 14.70)
+  Width: 17.78, Height: 24.78
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 14 main shapes
+Processing 5 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -7.62 -> -13.21 (offset=0.508)
+    Pin bounds: (3.17, -15.11) to (6.99, -3.17)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -7.62 -> -13.21 (offset=0.508)
+    Pin bounds: (-6.99, -15.11) to (-3.17, -3.17)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 7.62 -> 13.21 (offset=0.508)
+    Pin bounds: (5.71, 3.17) to (9.53, 15.11)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 7.62 -> 13.21 (offset=0.508)
+    Pin bounds: (0.63, 3.17) to (4.45, 15.11)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 7.62 -> 13.21 (offset=0.508)
+    Pin bounds: (-6.99, 3.17) to (-3.17, 15.11)
+After geometry processing: (-10.16, -15.11) to (10.16, 15.11)
+  Width: 20.32, Height: 30.23
+FINAL BBOX: (-10.41, -22.91) to (10.41, 27.91)
+  Width: 20.83, Height: 50.81
+==================================================
+
+Processing 6 main shapes
+Processing 3 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -5.08 -> -10.67 (offset=0.508)
+    Pin bounds: (0.64, -12.57) to (4.45, -0.64)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -5.46 (offset=0.508)
+    Pin bounds: (-7.37, -1.91) to (1.91, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 5.08 -> 10.67 (offset=0.508)
+    Pin bounds: (0.63, 0.64) to (4.45, 12.57)
+After geometry processing: (-7.37, -12.57) to (4.45, 12.57)
+  Width: 11.81, Height: 25.15
+FINAL BBOX: (-7.62, -20.37) to (4.70, 25.37)
+  Width: 12.32, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 3 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -3.81 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, -1.91) to (0.64, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 3.81 -> 6.73 (offset=0.508)
+    Pin bounds: (-0.64, -1.91) to (8.64, 1.91)
+After geometry processing: (-8.64, -1.91) to (8.64, 1.91)
+  Width: 17.27, Height: 3.81
+FINAL BBOX: (-8.89, -9.70) to (8.89, 14.70)
+  Width: 17.78, Height: 24.40
+==================================================
+
+Processing 5 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -3.81 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, -1.91) to (0.64, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 3.81 -> 6.73 (offset=0.508)
+    Pin bounds: (-0.64, -1.91) to (8.64, 1.91)
+After geometry processing: (-8.64, -2.29) to (8.64, 1.91)
+  Width: 17.27, Height: 4.19
+FINAL BBOX: (-8.89, -10.08) to (8.89, 14.70)
+  Width: 17.78, Height: 24.78
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+
+🔍 WRITER_INIT: Circuit='ac_safety'
+🔍 WRITER_INIT:   Hierarchical path=['cd6f48d9-edef-41da-875d-d283752e82b0', '134eb756-d854-4607-8e89-c7589d5f32c8']
+🔍 WRITER_INIT:   Self UUID=d1c19e94-588e-40f7-8ea6-37eb4991f800
+🔍 WRITER_INIT:   Root UUID (path[0])=cd6f48d9-edef-41da-875d-d283752e82b0
+2026-12-22 06:31:01,477 - WARNING - circuit_synth.kicad.core.symbol_cache - KICAD_SYMBOL_DIR not set or invalid, trying default paths
+Processing 7 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, -1.91) to (0.64, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, -4.45) to (0.64, -0.64)
+After geometry processing: (-8.64, -4.45) to (1.27, 1.91)
+  Width: 9.91, Height: 6.35
+FINAL BBOX: (-8.89, -12.24) to (1.52, 14.70)
+  Width: 10.41, Height: 26.94
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 3 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 7 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, -1.91) to (0.64, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, -4.45) to (0.64, -0.64)
+After geometry processing: (-8.64, -4.45) to (1.27, 1.91)
+  Width: 9.91, Height: 6.35
+FINAL BBOX: (-8.89, -12.24) to (1.52, 14.70)
+  Width: 10.41, Height: 26.94
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 7 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, -1.91) to (0.64, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, -4.45) to (0.64, -0.64)
+After geometry processing: (-8.64, -4.45) to (1.27, 1.91)
+  Width: 9.91, Height: 6.35
+FINAL BBOX: (-8.89, -12.24) to (1.52, 14.70)
+  Width: 10.41, Height: 26.94
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 3 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 7 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, -1.91) to (0.64, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -5.08 -> -6.73 (offset=0.508)
+    Pin bounds: (-8.64, -4.45) to (0.64, -0.64)
+After geometry processing: (-8.64, -4.45) to (1.27, 1.91)
+  Width: 9.91, Height: 6.35
+FINAL BBOX: (-8.89, -12.24) to (1.52, 14.70)
+  Width: 10.41, Height: 26.94
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+
+🔍 WRITER_INIT: Circuit='power_meter'
+🔍 WRITER_INIT:   Hierarchical path=['cd6f48d9-edef-41da-875d-d283752e82b0', '63c755bf-0504-49dd-b347-e99bf17d5180']
+🔍 WRITER_INIT:   Self UUID=1aefa815-0e26-4600-a6cb-00d95eeeda7b
+🔍 WRITER_INIT:   Root UUID (path[0])=cd6f48d9-edef-41da-875d-d283752e82b0
+2026-12-22 06:31:04,098 - WARNING - circuit_synth.kicad.core.symbol_cache - KICAD_SYMBOL_DIR not set or invalid, trying default paths
+2026-12-22 06:31:04,123 - WARNING - circuit_synth.kicad.core.symbol_cache - KICAD_SYMBOL_DIR not set or invalid, trying default paths
+2026-12-22 06:31:04,124 - WARNING - circuit_synth.kicad.core.symbol_cache - KICAD_SYMBOL_DIR not set or invalid, trying default paths
+Processing 5 main shapes
+Processing 4 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, -4.45) to (-5.71, -0.64)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, 0.64) to (-5.71, 4.45)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, -4.45) to (14.99, -0.63)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, 0.64) to (14.99, 4.45)
+After geometry processing: (-14.99, -5.08) to (14.99, 5.08)
+  Width: 29.97, Height: 10.16
+FINAL BBOX: (-15.24, -12.87) to (15.24, 17.87)
+  Width: 30.48, Height: 30.75
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 8 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 7.62 -> 13.21 (offset=0.508)
+    Pin bounds: (-1.91, 3.17) to (1.91, 15.11)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, 0.64) to (-5.71, 4.45)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, -1.91) to (-5.71, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, -4.45) to (-5.71, -0.64)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -7.62 -> -13.21 (offset=0.508)
+    Pin bounds: (-1.91, -15.11) to (1.91, -3.17)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, 0.64) to (14.99, 4.45)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, -1.91) to (14.99, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, -4.45) to (14.99, -0.63)
+After geometry processing: (-14.99, -15.11) to (14.99, 15.11)
+  Width: 29.97, Height: 30.23
+FINAL BBOX: (-15.24, -22.91) to (15.24, 27.91)
+  Width: 30.48, Height: 50.81
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 25 main shapes
+Processing 16 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, 8.26) to (-5.71, 12.06)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, 5.71) to (14.99, 9.53)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, -6.99) to (14.99, -3.17)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, -4.45) to (14.99, -0.63)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, -1.91) to (14.99, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, 0.64) to (14.99, 4.45)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, -12.06) to (14.99, -8.26)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, 8.26) to (14.99, 12.06)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, -12.06) to (-5.71, -8.26)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, 0.64) to (-5.71, 4.45)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, -1.91) to (-5.71, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, -4.45) to (-5.71, -0.64)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, -6.99) to (-5.71, -3.17)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, 5.71) to (-5.71, 9.53)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, -12.06) to (-5.71, -8.26)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, -12.06) to (14.99, -8.26)
+After geometry processing: (-14.99, -12.70) to (14.99, 12.70)
+  Width: 29.97, Height: 25.40
+FINAL BBOX: (-15.24, -20.49) to (15.24, 25.49)
+  Width: 30.48, Height: 45.99
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 5 main shapes
+Processing 4 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, -4.45) to (-5.71, -0.64)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, 0.64) to (-5.71, 4.45)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, -4.45) to (14.99, -0.63)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, 0.64) to (14.99, 4.45)
+After geometry processing: (-14.99, -5.08) to (14.99, 5.08)
+  Width: 29.97, Height: 10.16
+FINAL BBOX: (-15.24, -12.87) to (15.24, 17.87)
+  Width: 30.48, Height: 30.75
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 8 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 7.62 -> 13.21 (offset=0.508)
+    Pin bounds: (-1.91, 3.17) to (1.91, 15.11)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, 0.64) to (-5.71, 4.45)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, -1.91) to (-5.71, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, -4.45) to (-5.71, -0.64)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -7.62 -> -13.21 (offset=0.508)
+    Pin bounds: (-1.91, -15.11) to (1.91, -3.17)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, 0.64) to (14.99, 4.45)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, -1.91) to (14.99, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, -4.45) to (14.99, -0.63)
+After geometry processing: (-14.99, -15.11) to (14.99, 15.11)
+  Width: 29.97, Height: 30.23
+FINAL BBOX: (-15.24, -22.91) to (15.24, 27.91)
+  Width: 30.48, Height: 50.81
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 10.67 (offset=0.508)
+    Pin bounds: (-1.91, 0.64) to (1.91, 12.57)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -10.67 (offset=0.508)
+    Pin bounds: (-1.91, -12.57) to (1.91, -0.64)
+After geometry processing: (-1.91, -12.57) to (1.91, 12.57)
+  Width: 3.81, Height: 25.15
+FINAL BBOX: (-5.00, -20.37) to (5.00, 25.37)
+  Width: 10.00, Height: 45.73
+==================================================
+
+Processing 25 main shapes
+Processing 16 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, 8.26) to (-5.71, 12.06)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, 5.71) to (14.99, 9.53)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, -6.99) to (14.99, -3.17)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, -4.45) to (14.99, -0.63)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, -1.91) to (14.99, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, 0.64) to (14.99, 4.45)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, -12.06) to (14.99, -8.26)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, 8.26) to (14.99, 12.06)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, -12.06) to (-5.71, -8.26)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, 0.64) to (-5.71, 4.45)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, -1.91) to (-5.71, 1.91)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, -4.45) to (-5.71, -0.64)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, -6.99) to (-5.71, -3.17)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, 5.71) to (-5.71, 9.53)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 0 (Right pin): min_x -10.16 -> -13.08 (offset=0.508)
+    Pin bounds: (-14.99, -12.06) to (-5.71, -8.26)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 180 (Left pin): max_x 10.16 -> 13.08 (offset=0.508)
+    Pin bounds: (5.71, -12.06) to (14.99, -8.26)
+After geometry processing: (-14.99, -12.70) to (14.99, 12.70)
+  Width: 29.97, Height: 25.40
+FINAL BBOX: (-15.24, -20.49) to (15.24, 25.49)
+  Width: 30.48, Height: 45.99
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 2 main shapes
+Processing 2 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 3.81 -> 9.14 (offset=0.508)
+    Pin bounds: (-1.91, -0.89) to (1.91, 11.05)
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y -3.81 -> -9.14 (offset=0.508)
+    Pin bounds: (-1.91, -11.05) to (1.91, 0.89)
+After geometry processing: (-2.03, -11.05) to (2.03, 11.05)
+  Width: 4.06, Height: 22.10
+FINAL BBOX: (-5.00, -18.84) to (5.00, 23.84)
+  Width: 10.00, Height: 42.69
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 1 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 270 (Down pin): max_y 0.00 -> 8.13 (offset=0.508)
+    Pin bounds: (-1.91, -1.91) to (1.91, 10.03)
+After geometry processing: (-1.91, -2.54) to (1.91, 10.03)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -10.33) to (5.00, 22.83)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+Processing 3 main shapes
+Processing 1 main pins
+    label_width=4.95, label_height=7.62 (len=3)
+    Angle 90 (Up pin): min_y 0.00 -> -8.13 (offset=0.508)
+    Pin bounds: (-1.91, -10.03) to (1.91, 1.91)
+After geometry processing: (-1.91, -10.03) to (1.91, 2.54)
+  Width: 3.81, Height: 12.57
+FINAL BBOX: (-5.00, -17.83) to (5.00, 15.33)
+  Width: 10.00, Height: 33.16
+==================================================
+
+2026-12-22 06:31:06.183 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net 'GND' -> power:GND
+2026-12-22 06:31:06.183 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '3V3' -> power:+3V3
+2026-12-22 06:31:06.183 +00:00 | DEBUG    | circuit_synth.core.net:__init__:91 - Auto-detected power net '+5V' -> power:+5V
+postprocess: root pins stripped, refs renumbered, NC flags added, lib tables written
+generation result: True 

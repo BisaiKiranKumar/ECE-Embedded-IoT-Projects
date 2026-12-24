@@ -1,0 +1,71 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-21T14:00:19",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/7c2c6510-e283-48ef-a48d-1f0700630e8a",
+            "violations": []
+        },
+        {
+            "path": "/Sensor_Node_1/",
+            "uuid_path": "/7c2c6510-e283-48ef-a48d-1f0700630e8a/f3486d60-440e-49f1-8663-5e5195d03a57",
+            "violations": []
+        },
+        {
+            "path": "/Sensor_Node_4/",
+            "uuid_path": "/7c2c6510-e283-48ef-a48d-1f0700630e8a/873d2322-5f3b-4b70-b095-7b3b63de58e8",
+            "violations": []
+        },
+        {
+            "path": "/Sensor_Node_2/",
+            "uuid_path": "/7c2c6510-e283-48ef-a48d-1f0700630e8a/84755560-ea5e-4f75-8a92-6a49fa742e63",
+            "violations": []
+        },
+        {
+            "path": "/Sensor_Node_5/",
+            "uuid_path": "/7c2c6510-e283-48ef-a48d-1f0700630e8a/4499baf5-1953-4c05-bd13-e188f260fdc6",
+            "violations": []
+        },
+        {
+            "path": "/Gateway_2/",
+            "uuid_path": "/7c2c6510-e283-48ef-a48d-1f0700630e8a/690c8cbf-7d3a-470c-8cd2-472c7f7486c5",
+            "violations": []
+        },
+        {
+            "path": "/Sensor_Node_3/",
+            "uuid_path": "/7c2c6510-e283-48ef-a48d-1f0700630e8a/7cb2ff4b-e66a-4fe7-8dda-0155d41210e3",
+            "violations": []
+        },
+        {
+            "path": "/Gateway_1/",
+            "uuid_path": "/7c2c6510-e283-48ef-a48d-1f0700630e8a/e1f2dd1c-ae2e-4208-aa6b-ba07af32dd39",
+            "violations": []
+        }
+    ],
+    "source": "esp32_mesh_network.kicad_sch"
+}

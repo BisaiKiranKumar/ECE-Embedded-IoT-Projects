@@ -1,0 +1,1474 @@
+{
+  "project": "esp32_mesh_network",
+  "schema_version": 1,
+  "sheets": {
+    "Gateway_1": {
+      "algorithm": "professional",
+      "attempts": 5,
+      "circuit": "Gateway_1",
+      "config": {
+        "algorithm": "professional",
+        "expansion_factor": 1.25,
+        "grid_size": 2.54,
+        "group_spacing": 12.7,
+        "max_retries": 4,
+        "max_sheet_size": "A1",
+        "max_signal_fanout": 12,
+        "min_spacing": 5.08,
+        "quality_threshold": 85.0,
+        "route_wires": false,
+        "target_utilization": 0.65,
+        "wire_bend_penalty": 5.0,
+        "wire_clearance": 1.27,
+        "wire_crossing_penalty": 25.0,
+        "wire_grid_size": 1.27
+      },
+      "metrics": {
+        "clearance_violations": 0,
+        "estimated_wire_length": 18925.54,
+        "item_count": 36,
+        "legal": true,
+        "overflow_count": 0,
+        "overlap_area": 0.0,
+        "overlap_count": 0,
+        "score": 97.65,
+        "utilization": 0.3459
+      },
+      "positions": {
+        "#FLG601_U1": {
+          "x": 320.04,
+          "y": 86.36
+        },
+        "#FLG602_U1": {
+          "x": 391.16,
+          "y": 147.32
+        },
+        "#FLG603_U1": {
+          "x": 246.38,
+          "y": 111.76
+        },
+        "#FLG604_U1": {
+          "x": 302.26,
+          "y": 33.02
+        },
+        "C601_U1": {
+          "x": 337.82,
+          "y": 91.44
+        },
+        "C602_U1": {
+          "x": 355.6,
+          "y": 91.44
+        },
+        "C603_U1": {
+          "x": 373.38,
+          "y": 91.44
+        },
+        "C604_U1": {
+          "x": 320.04,
+          "y": 38.1
+        },
+        "C605_U1": {
+          "x": 337.82,
+          "y": 38.1
+        },
+        "C606_U1": {
+          "x": 355.6,
+          "y": 38.1
+        },
+        "C607_U1": {
+          "x": 373.38,
+          "y": 38.1
+        },
+        "C608_U1": {
+          "x": 284.48,
+          "y": 93.98
+        },
+        "C609_U1": {
+          "x": 35.56,
+          "y": 134.62
+        },
+        "C610_U1": {
+          "x": 320.04,
+          "y": 134.62
+        },
+        "C611_U1": {
+          "x": 195.58,
+          "y": 93.98
+        },
+        "C612_U1": {
+          "x": 266.7,
+          "y": 93.98
+        },
+        "D601_U1": {
+          "x": 274.32,
+          "y": 139.7
+        },
+        "D602_U1": {
+          "x": 139.7,
+          "y": 144.78
+        },
+        "D603_U1": {
+          "x": 182.88,
+          "y": 144.78
+        },
+        "J601_U1": {
+          "x": 231.14000000000001,
+          "y": 50.8
+        },
+        "L601_U1": {
+          "x": 391.16,
+          "y": 38.1
+        },
+        "R601_U1": {
+          "x": 355.6,
+          "y": 147.32
+        },
+        "R602_U1": {
+          "x": 373.38,
+          "y": 147.32
+        },
+        "R603_U1": {
+          "x": 195.58,
+          "y": 38.1
+        },
+        "R604_U1": {
+          "x": 266.7,
+          "y": 38.1
+        },
+        "R605_U1": {
+          "x": 302.26,
+          "y": 83.82000000000001
+        },
+        "R606_U1": {
+          "x": 337.82,
+          "y": 147.32
+        },
+        "R607_U1": {
+          "x": 302.26,
+          "y": 142.24
+        },
+        "R608_U1": {
+          "x": 284.48,
+          "y": 38.1
+        },
+        "R609_U1": {
+          "x": 391.16,
+          "y": 96.52
+        },
+        "R610_U1": {
+          "x": 17.78,
+          "y": 99.06
+        },
+        "SW601_U1": {
+          "x": 40.64,
+          "y": 88.9
+        },
+        "SW602_U1": {
+          "x": 220.98,
+          "y": 109.22
+        },
+        "U601_U1": {
+          "x": 33.02,
+          "y": 40.64
+        },
+        "U602_U1": {
+          "x": 86.36,
+          "y": 73.66
+        },
+        "U603_U1": {
+          "x": 152.4,
+          "y": 68.58
+        }
+      },
+      "rendered_validation": {
+        "clearance_pairs": [],
+        "clearance_violation_count": 0,
+        "item_count": 36,
+        "legal": true,
+        "overflow_count": 0,
+        "overflow_items": [],
+        "overlap_count": 0,
+        "overlap_pairs": [],
+        "score": 97.65,
+        "threshold_met": true
+      },
+      "sheet": "A3",
+      "sheet_dimensions": [
+        420.0,
+        297.0
+      ],
+      "spacing": 5.537704269984589,
+      "threshold_met": true
+    },
+    "Gateway_2": {
+      "algorithm": "professional",
+      "attempts": 5,
+      "circuit": "Gateway_2",
+      "config": {
+        "algorithm": "professional",
+        "expansion_factor": 1.25,
+        "grid_size": 2.54,
+        "group_spacing": 12.7,
+        "max_retries": 4,
+        "max_sheet_size": "A1",
+        "max_signal_fanout": 12,
+        "min_spacing": 5.08,
+        "quality_threshold": 85.0,
+        "route_wires": false,
+        "target_utilization": 0.65,
+        "wire_bend_penalty": 5.0,
+        "wire_clearance": 1.27,
+        "wire_crossing_penalty": 25.0,
+        "wire_grid_size": 1.27
+      },
+      "metrics": {
+        "clearance_violations": 0,
+        "estimated_wire_length": 18925.54,
+        "item_count": 36,
+        "legal": true,
+        "overflow_count": 0,
+        "overlap_area": 0.0,
+        "overlap_count": 0,
+        "score": 97.65,
+        "utilization": 0.3459
+      },
+      "positions": {
+        "#FLG701_U1": {
+          "x": 320.04,
+          "y": 86.36
+        },
+        "#FLG702_U1": {
+          "x": 391.16,
+          "y": 147.32
+        },
+        "#FLG703_U1": {
+          "x": 246.38,
+          "y": 111.76
+        },
+        "#FLG704_U1": {
+          "x": 302.26,
+          "y": 33.02
+        },
+        "C701_U1": {
+          "x": 337.82,
+          "y": 91.44
+        },
+        "C702_U1": {
+          "x": 355.6,
+          "y": 91.44
+        },
+        "C703_U1": {
+          "x": 373.38,
+          "y": 91.44
+        },
+        "C704_U1": {
+          "x": 320.04,
+          "y": 38.1
+        },
+        "C705_U1": {
+          "x": 337.82,
+          "y": 38.1
+        },
+        "C706_U1": {
+          "x": 355.6,
+          "y": 38.1
+        },
+        "C707_U1": {
+          "x": 373.38,
+          "y": 38.1
+        },
+        "C708_U1": {
+          "x": 284.48,
+          "y": 93.98
+        },
+        "C709_U1": {
+          "x": 35.56,
+          "y": 134.62
+        },
+        "C710_U1": {
+          "x": 320.04,
+          "y": 134.62
+        },
+        "C711_U1": {
+          "x": 195.58,
+          "y": 93.98
+        },
+        "C712_U1": {
+          "x": 266.7,
+          "y": 93.98
+        },
+        "D701_U1": {
+          "x": 274.32,
+          "y": 139.7
+        },
+        "D702_U1": {
+          "x": 139.7,
+          "y": 144.78
+        },
+        "D703_U1": {
+          "x": 182.88,
+          "y": 144.78
+        },
+        "J701_U1": {
+          "x": 231.14000000000001,
+          "y": 50.8
+        },
+        "L701_U1": {
+          "x": 391.16,
+          "y": 38.1
+        },
+        "R701_U1": {
+          "x": 355.6,
+          "y": 147.32
+        },
+        "R702_U1": {
+          "x": 373.38,
+          "y": 147.32
+        },
+        "R703_U1": {
+          "x": 195.58,
+          "y": 38.1
+        },
+        "R704_U1": {
+          "x": 266.7,
+          "y": 38.1
+        },
+        "R705_U1": {
+          "x": 302.26,
+          "y": 83.82000000000001
+        },
+        "R706_U1": {
+          "x": 337.82,
+          "y": 147.32
+        },
+        "R707_U1": {
+          "x": 302.26,
+          "y": 142.24
+        },
+        "R708_U1": {
+          "x": 284.48,
+          "y": 38.1
+        },
+        "R709_U1": {
+          "x": 391.16,
+          "y": 96.52
+        },
+        "R710_U1": {
+          "x": 17.78,
+          "y": 99.06
+        },
+        "SW701_U1": {
+          "x": 40.64,
+          "y": 88.9
+        },
+        "SW702_U1": {
+          "x": 220.98,
+          "y": 109.22
+        },
+        "U701_U1": {
+          "x": 33.02,
+          "y": 40.64
+        },
+        "U702_U1": {
+          "x": 86.36,
+          "y": 73.66
+        },
+        "U703_U1": {
+          "x": 152.4,
+          "y": 68.58
+        }
+      },
+      "rendered_validation": {
+        "clearance_pairs": [],
+        "clearance_violation_count": 0,
+        "item_count": 36,
+        "legal": true,
+        "overflow_count": 0,
+        "overflow_items": [],
+        "overlap_count": 0,
+        "overlap_pairs": [],
+        "score": 97.65,
+        "threshold_met": true
+      },
+      "sheet": "A3",
+      "sheet_dimensions": [
+        420.0,
+        297.0
+      ],
+      "spacing": 5.537704269984589,
+      "threshold_met": true
+    },
+    "Sensor_Node_1": {
+      "algorithm": "professional",
+      "attempts": 5,
+      "circuit": "Sensor_Node_1",
+      "config": {
+        "algorithm": "professional",
+        "expansion_factor": 1.25,
+        "grid_size": 2.54,
+        "group_spacing": 12.7,
+        "max_retries": 4,
+        "max_sheet_size": "A1",
+        "max_signal_fanout": 12,
+        "min_spacing": 5.08,
+        "quality_threshold": 85.0,
+        "route_wires": false,
+        "target_utilization": 0.65,
+        "wire_bend_penalty": 5.0,
+        "wire_clearance": 1.27,
+        "wire_crossing_penalty": 25.0,
+        "wire_grid_size": 1.27
+      },
+      "metrics": {
+        "clearance_violations": 0,
+        "estimated_wire_length": 12379.96,
+        "item_count": 36,
+        "legal": true,
+        "overflow_count": 0,
+        "overlap_area": 0.0,
+        "overlap_count": 0,
+        "score": 97.84,
+        "utilization": 0.3276
+      },
+      "positions": {
+        "#FLG101_U1": {
+          "x": 180.34,
+          "y": 104.14
+        },
+        "#FLG102_U1": {
+          "x": 88.9,
+          "y": 129.54
+        },
+        "C101_U1": {
+          "x": 198.12,
+          "y": 109.22
+        },
+        "C102_U1": {
+          "x": 215.9,
+          "y": 109.22
+        },
+        "C103_U1": {
+          "x": 142.24,
+          "y": 137.16
+        },
+        "C104_U1": {
+          "x": 160.02,
+          "y": 137.16
+        },
+        "C105_U1": {
+          "x": 332.74,
+          "y": 144.78
+        },
+        "C106_U1": {
+          "x": 251.46,
+          "y": 147.32
+        },
+        "C107_U1": {
+          "x": 144.78,
+          "y": 83.82000000000001
+        },
+        "C108_U1": {
+          "x": 350.52,
+          "y": 93.98
+        },
+        "C109_U1": {
+          "x": 269.24,
+          "y": 147.32
+        },
+        "C110_U1": {
+          "x": 350.52,
+          "y": 147.32
+        },
+        "C111_U1": {
+          "x": 332.74,
+          "y": 38.1
+        },
+        "C112_U1": {
+          "x": 162.56,
+          "y": 83.82000000000001
+        },
+        "C113_U1": {
+          "x": 332.74,
+          "y": 91.44
+        },
+        "C114_U1": {
+          "x": 254.0,
+          "y": 93.98
+        },
+        "C115_U1": {
+          "x": 271.78000000000003,
+          "y": 93.98
+        },
+        "J101_U1": {
+          "x": 373.38,
+          "y": 109.22
+        },
+        "J102_U1": {
+          "x": 375.92,
+          "y": 71.12
+        },
+        "J103_U1": {
+          "x": 101.6,
+          "y": 30.48
+        },
+        "L101_U1": {
+          "x": 233.68,
+          "y": 111.76
+        },
+        "R101_U1": {
+          "x": 106.68,
+          "y": 121.92
+        },
+        "R102_U1": {
+          "x": 124.46000000000001,
+          "y": 121.92
+        },
+        "R103_U1": {
+          "x": 350.52,
+          "y": 38.1
+        },
+        "R104_U1": {
+          "x": 401.32,
+          "y": 38.1
+        },
+        "R105_U1": {
+          "x": 254.0,
+          "y": 38.1
+        },
+        "R106_U1": {
+          "x": 271.78000000000003,
+          "y": 38.1
+        },
+        "R107_U1": {
+          "x": 88.9,
+          "y": 78.74
+        },
+        "R108_U1": {
+          "x": 401.32,
+          "y": 96.52
+        },
+        "SW101_U1": {
+          "x": 375.92,
+          "y": 30.48
+        },
+        "SW102_U1": {
+          "x": 116.84,
+          "y": 73.66
+        },
+        "U102_U1": {
+          "x": 302.26,
+          "y": 101.6
+        },
+        "U103_U1": {
+          "x": 154.94,
+          "y": 33.02
+        },
+        "U104_U1": {
+          "x": 45.72,
+          "y": 73.66
+        },
+        "U105_U1": {
+          "x": 302.26,
+          "y": 43.18
+        },
+        "U106_U1": {
+          "x": 215.9,
+          "y": 45.72
+        }
+      },
+      "rendered_validation": {
+        "clearance_pairs": [],
+        "clearance_violation_count": 0,
+        "item_count": 36,
+        "legal": true,
+        "overflow_count": 0,
+        "overflow_items": [],
+        "overlap_count": 0,
+        "overlap_pairs": [],
+        "score": 97.84,
+        "threshold_met": true
+      },
+      "sheet": "A3",
+      "sheet_dimensions": [
+        420.0,
+        297.0
+      ],
+      "spacing": 5.38949197574291,
+      "threshold_met": true
+    },
+    "Sensor_Node_2": {
+      "algorithm": "professional",
+      "attempts": 5,
+      "circuit": "Sensor_Node_2",
+      "config": {
+        "algorithm": "professional",
+        "expansion_factor": 1.25,
+        "grid_size": 2.54,
+        "group_spacing": 12.7,
+        "max_retries": 4,
+        "max_sheet_size": "A1",
+        "max_signal_fanout": 12,
+        "min_spacing": 5.08,
+        "quality_threshold": 85.0,
+        "route_wires": false,
+        "target_utilization": 0.65,
+        "wire_bend_penalty": 5.0,
+        "wire_clearance": 1.27,
+        "wire_crossing_penalty": 25.0,
+        "wire_grid_size": 1.27
+      },
+      "metrics": {
+        "clearance_violations": 0,
+        "estimated_wire_length": 12379.96,
+        "item_count": 36,
+        "legal": true,
+        "overflow_count": 0,
+        "overlap_area": 0.0,
+        "overlap_count": 0,
+        "score": 97.84,
+        "utilization": 0.3276
+      },
+      "positions": {
+        "#FLG201_U1": {
+          "x": 180.34,
+          "y": 104.14
+        },
+        "#FLG202_U1": {
+          "x": 88.9,
+          "y": 129.54
+        },
+        "C201_U1": {
+          "x": 198.12,
+          "y": 109.22
+        },
+        "C202_U1": {
+          "x": 215.9,
+          "y": 109.22
+        },
+        "C203_U1": {
+          "x": 142.24,
+          "y": 137.16
+        },
+        "C204_U1": {
+          "x": 160.02,
+          "y": 137.16
+        },
+        "C205_U1": {
+          "x": 332.74,
+          "y": 144.78
+        },
+        "C206_U1": {
+          "x": 251.46,
+          "y": 147.32
+        },
+        "C207_U1": {
+          "x": 144.78,
+          "y": 83.82000000000001
+        },
+        "C208_U1": {
+          "x": 350.52,
+          "y": 93.98
+        },
+        "C209_U1": {
+          "x": 269.24,
+          "y": 147.32
+        },
+        "C210_U1": {
+          "x": 350.52,
+          "y": 147.32
+        },
+        "C211_U1": {
+          "x": 332.74,
+          "y": 38.1
+        },
+        "C212_U1": {
+          "x": 162.56,
+          "y": 83.82000000000001
+        },
+        "C213_U1": {
+          "x": 332.74,
+          "y": 91.44
+        },
+        "C214_U1": {
+          "x": 254.0,
+          "y": 93.98
+        },
+        "C215_U1": {
+          "x": 271.78000000000003,
+          "y": 93.98
+        },
+        "J201_U1": {
+          "x": 373.38,
+          "y": 109.22
+        },
+        "J202_U1": {
+          "x": 375.92,
+          "y": 71.12
+        },
+        "J203_U1": {
+          "x": 101.6,
+          "y": 30.48
+        },
+        "L201_U1": {
+          "x": 233.68,
+          "y": 111.76
+        },
+        "R201_U1": {
+          "x": 106.68,
+          "y": 121.92
+        },
+        "R202_U1": {
+          "x": 124.46000000000001,
+          "y": 121.92
+        },
+        "R203_U1": {
+          "x": 350.52,
+          "y": 38.1
+        },
+        "R204_U1": {
+          "x": 401.32,
+          "y": 38.1
+        },
+        "R205_U1": {
+          "x": 254.0,
+          "y": 38.1
+        },
+        "R206_U1": {
+          "x": 271.78000000000003,
+          "y": 38.1
+        },
+        "R207_U1": {
+          "x": 88.9,
+          "y": 78.74
+        },
+        "R208_U1": {
+          "x": 401.32,
+          "y": 96.52
+        },
+        "SW201_U1": {
+          "x": 375.92,
+          "y": 30.48
+        },
+        "SW202_U1": {
+          "x": 116.84,
+          "y": 73.66
+        },
+        "U202_U1": {
+          "x": 302.26,
+          "y": 101.6
+        },
+        "U203_U1": {
+          "x": 154.94,
+          "y": 33.02
+        },
+        "U204_U1": {
+          "x": 45.72,
+          "y": 73.66
+        },
+        "U205_U1": {
+          "x": 302.26,
+          "y": 43.18
+        },
+        "U206_U1": {
+          "x": 215.9,
+          "y": 45.72
+        }
+      },
+      "rendered_validation": {
+        "clearance_pairs": [],
+        "clearance_violation_count": 0,
+        "item_count": 36,
+        "legal": true,
+        "overflow_count": 0,
+        "overflow_items": [],
+        "overlap_count": 0,
+        "overlap_pairs": [],
+        "score": 97.84,
+        "threshold_met": true
+      },
+      "sheet": "A3",
+      "sheet_dimensions": [
+        420.0,
+        297.0
+      ],
+      "spacing": 5.38949197574291,
+      "threshold_met": true
+    },
+    "Sensor_Node_3": {
+      "algorithm": "professional",
+      "attempts": 5,
+      "circuit": "Sensor_Node_3",
+      "config": {
+        "algorithm": "professional",
+        "expansion_factor": 1.25,
+        "grid_size": 2.54,
+        "group_spacing": 12.7,
+        "max_retries": 4,
+        "max_sheet_size": "A1",
+        "max_signal_fanout": 12,
+        "min_spacing": 5.08,
+        "quality_threshold": 85.0,
+        "route_wires": false,
+        "target_utilization": 0.65,
+        "wire_bend_penalty": 5.0,
+        "wire_clearance": 1.27,
+        "wire_crossing_penalty": 25.0,
+        "wire_grid_size": 1.27
+      },
+      "metrics": {
+        "clearance_violations": 0,
+        "estimated_wire_length": 12379.96,
+        "item_count": 36,
+        "legal": true,
+        "overflow_count": 0,
+        "overlap_area": 0.0,
+        "overlap_count": 0,
+        "score": 97.84,
+        "utilization": 0.3276
+      },
+      "positions": {
+        "#FLG301_U1": {
+          "x": 180.34,
+          "y": 104.14
+        },
+        "#FLG302_U1": {
+          "x": 88.9,
+          "y": 129.54
+        },
+        "C301_U1": {
+          "x": 198.12,
+          "y": 109.22
+        },
+        "C302_U1": {
+          "x": 215.9,
+          "y": 109.22
+        },
+        "C303_U1": {
+          "x": 142.24,
+          "y": 137.16
+        },
+        "C304_U1": {
+          "x": 160.02,
+          "y": 137.16
+        },
+        "C305_U1": {
+          "x": 332.74,
+          "y": 144.78
+        },
+        "C306_U1": {
+          "x": 251.46,
+          "y": 147.32
+        },
+        "C307_U1": {
+          "x": 144.78,
+          "y": 83.82000000000001
+        },
+        "C308_U1": {
+          "x": 350.52,
+          "y": 93.98
+        },
+        "C309_U1": {
+          "x": 269.24,
+          "y": 147.32
+        },
+        "C310_U1": {
+          "x": 350.52,
+          "y": 147.32
+        },
+        "C311_U1": {
+          "x": 332.74,
+          "y": 38.1
+        },
+        "C312_U1": {
+          "x": 162.56,
+          "y": 83.82000000000001
+        },
+        "C313_U1": {
+          "x": 332.74,
+          "y": 91.44
+        },
+        "C314_U1": {
+          "x": 254.0,
+          "y": 93.98
+        },
+        "C315_U1": {
+          "x": 271.78000000000003,
+          "y": 93.98
+        },
+        "J301_U1": {
+          "x": 373.38,
+          "y": 109.22
+        },
+        "J302_U1": {
+          "x": 375.92,
+          "y": 71.12
+        },
+        "J303_U1": {
+          "x": 101.6,
+          "y": 30.48
+        },
+        "L301_U1": {
+          "x": 233.68,
+          "y": 111.76
+        },
+        "R301_U1": {
+          "x": 106.68,
+          "y": 121.92
+        },
+        "R302_U1": {
+          "x": 124.46000000000001,
+          "y": 121.92
+        },
+        "R303_U1": {
+          "x": 350.52,
+          "y": 38.1
+        },
+        "R304_U1": {
+          "x": 401.32,
+          "y": 38.1
+        },
+        "R305_U1": {
+          "x": 254.0,
+          "y": 38.1
+        },
+        "R306_U1": {
+          "x": 271.78000000000003,
+          "y": 38.1
+        },
+        "R307_U1": {
+          "x": 88.9,
+          "y": 78.74
+        },
+        "R308_U1": {
+          "x": 401.32,
+          "y": 96.52
+        },
+        "SW301_U1": {
+          "x": 375.92,
+          "y": 30.48
+        },
+        "SW302_U1": {
+          "x": 116.84,
+          "y": 73.66
+        },
+        "U302_U1": {
+          "x": 302.26,
+          "y": 101.6
+        },
+        "U303_U1": {
+          "x": 154.94,
+          "y": 33.02
+        },
+        "U304_U1": {
+          "x": 45.72,
+          "y": 73.66
+        },
+        "U305_U1": {
+          "x": 302.26,
+          "y": 43.18
+        },
+        "U306_U1": {
+          "x": 215.9,
+          "y": 45.72
+        }
+      },
+      "rendered_validation": {
+        "clearance_pairs": [],
+        "clearance_violation_count": 0,
+        "item_count": 36,
+        "legal": true,
+        "overflow_count": 0,
+        "overflow_items": [],
+        "overlap_count": 0,
+        "overlap_pairs": [],
+        "score": 97.84,
+        "threshold_met": true
+      },
+      "sheet": "A3",
+      "sheet_dimensions": [
+        420.0,
+        297.0
+      ],
+      "spacing": 5.38949197574291,
+      "threshold_met": true
+    },
+    "Sensor_Node_4": {
+      "algorithm": "professional",
+      "attempts": 5,
+      "circuit": "Sensor_Node_4",
+      "config": {
+        "algorithm": "professional",
+        "expansion_factor": 1.25,
+        "grid_size": 2.54,
+        "group_spacing": 12.7,
+        "max_retries": 4,
+        "max_sheet_size": "A1",
+        "max_signal_fanout": 12,
+        "min_spacing": 5.08,
+        "quality_threshold": 85.0,
+        "route_wires": false,
+        "target_utilization": 0.65,
+        "wire_bend_penalty": 5.0,
+        "wire_clearance": 1.27,
+        "wire_crossing_penalty": 25.0,
+        "wire_grid_size": 1.27
+      },
+      "metrics": {
+        "clearance_violations": 0,
+        "estimated_wire_length": 12379.96,
+        "item_count": 36,
+        "legal": true,
+        "overflow_count": 0,
+        "overlap_area": 0.0,
+        "overlap_count": 0,
+        "score": 97.84,
+        "utilization": 0.3276
+      },
+      "positions": {
+        "#FLG401_U1": {
+          "x": 180.34,
+          "y": 104.14
+        },
+        "#FLG402_U1": {
+          "x": 88.9,
+          "y": 129.54
+        },
+        "C401_U1": {
+          "x": 198.12,
+          "y": 109.22
+        },
+        "C402_U1": {
+          "x": 215.9,
+          "y": 109.22
+        },
+        "C403_U1": {
+          "x": 142.24,
+          "y": 137.16
+        },
+        "C404_U1": {
+          "x": 160.02,
+          "y": 137.16
+        },
+        "C405_U1": {
+          "x": 332.74,
+          "y": 144.78
+        },
+        "C406_U1": {
+          "x": 251.46,
+          "y": 147.32
+        },
+        "C407_U1": {
+          "x": 144.78,
+          "y": 83.82000000000001
+        },
+        "C408_U1": {
+          "x": 350.52,
+          "y": 93.98
+        },
+        "C409_U1": {
+          "x": 269.24,
+          "y": 147.32
+        },
+        "C410_U1": {
+          "x": 350.52,
+          "y": 147.32
+        },
+        "C411_U1": {
+          "x": 332.74,
+          "y": 38.1
+        },
+        "C412_U1": {
+          "x": 162.56,
+          "y": 83.82000000000001
+        },
+        "C413_U1": {
+          "x": 332.74,
+          "y": 91.44
+        },
+        "C414_U1": {
+          "x": 254.0,
+          "y": 93.98
+        },
+        "C415_U1": {
+          "x": 271.78000000000003,
+          "y": 93.98
+        },
+        "J401_U1": {
+          "x": 373.38,
+          "y": 109.22
+        },
+        "J402_U1": {
+          "x": 375.92,
+          "y": 71.12
+        },
+        "J403_U1": {
+          "x": 101.6,
+          "y": 30.48
+        },
+        "L401_U1": {
+          "x": 233.68,
+          "y": 111.76
+        },
+        "R401_U1": {
+          "x": 106.68,
+          "y": 121.92
+        },
+        "R402_U1": {
+          "x": 124.46000000000001,
+          "y": 121.92
+        },
+        "R403_U1": {
+          "x": 350.52,
+          "y": 38.1
+        },
+        "R404_U1": {
+          "x": 401.32,
+          "y": 38.1
+        },
+        "R405_U1": {
+          "x": 254.0,
+          "y": 38.1
+        },
+        "R406_U1": {
+          "x": 271.78000000000003,
+          "y": 38.1
+        },
+        "R407_U1": {
+          "x": 88.9,
+          "y": 78.74
+        },
+        "R408_U1": {
+          "x": 401.32,
+          "y": 96.52
+        },
+        "SW401_U1": {
+          "x": 375.92,
+          "y": 30.48
+        },
+        "SW402_U1": {
+          "x": 116.84,
+          "y": 73.66
+        },
+        "U402_U1": {
+          "x": 302.26,
+          "y": 101.6
+        },
+        "U403_U1": {
+          "x": 154.94,
+          "y": 33.02
+        },
+        "U404_U1": {
+          "x": 45.72,
+          "y": 73.66
+        },
+        "U405_U1": {
+          "x": 302.26,
+          "y": 43.18
+        },
+        "U406_U1": {
+          "x": 215.9,
+          "y": 45.72
+        }
+      },
+      "rendered_validation": {
+        "clearance_pairs": [],
+        "clearance_violation_count": 0,
+        "item_count": 36,
+        "legal": true,
+        "overflow_count": 0,
+        "overflow_items": [],
+        "overlap_count": 0,
+        "overlap_pairs": [],
+        "score": 97.84,
+        "threshold_met": true
+      },
+      "sheet": "A3",
+      "sheet_dimensions": [
+        420.0,
+        297.0
+      ],
+      "spacing": 5.38949197574291,
+      "threshold_met": true
+    },
+    "Sensor_Node_5": {
+      "algorithm": "professional",
+      "attempts": 5,
+      "circuit": "Sensor_Node_5",
+      "config": {
+        "algorithm": "professional",
+        "expansion_factor": 1.25,
+        "grid_size": 2.54,
+        "group_spacing": 12.7,
+        "max_retries": 4,
+        "max_sheet_size": "A1",
+        "max_signal_fanout": 12,
+        "min_spacing": 5.08,
+        "quality_threshold": 85.0,
+        "route_wires": false,
+        "target_utilization": 0.65,
+        "wire_bend_penalty": 5.0,
+        "wire_clearance": 1.27,
+        "wire_crossing_penalty": 25.0,
+        "wire_grid_size": 1.27
+      },
+      "metrics": {
+        "clearance_violations": 0,
+        "estimated_wire_length": 12379.96,
+        "item_count": 36,
+        "legal": true,
+        "overflow_count": 0,
+        "overlap_area": 0.0,
+        "overlap_count": 0,
+        "score": 97.84,
+        "utilization": 0.3276
+      },
+      "positions": {
+        "#FLG501_U1": {
+          "x": 180.34,
+          "y": 104.14
+        },
+        "#FLG502_U1": {
+          "x": 88.9,
+          "y": 129.54
+        },
+        "C501_U1": {
+          "x": 198.12,
+          "y": 109.22
+        },
+        "C502_U1": {
+          "x": 215.9,
+          "y": 109.22
+        },
+        "C503_U1": {
+          "x": 142.24,
+          "y": 137.16
+        },
+        "C504_U1": {
+          "x": 160.02,
+          "y": 137.16
+        },
+        "C505_U1": {
+          "x": 332.74,
+          "y": 144.78
+        },
+        "C506_U1": {
+          "x": 251.46,
+          "y": 147.32
+        },
+        "C507_U1": {
+          "x": 144.78,
+          "y": 83.82000000000001
+        },
+        "C508_U1": {
+          "x": 350.52,
+          "y": 93.98
+        },
+        "C509_U1": {
+          "x": 269.24,
+          "y": 147.32
+        },
+        "C510_U1": {
+          "x": 350.52,
+          "y": 147.32
+        },
+        "C511_U1": {
+          "x": 332.74,
+          "y": 38.1
+        },
+        "C512_U1": {
+          "x": 162.56,
+          "y": 83.82000000000001
+        },
+        "C513_U1": {
+          "x": 332.74,
+          "y": 91.44
+        },
+        "C514_U1": {
+          "x": 254.0,
+          "y": 93.98
+        },
+        "C515_U1": {
+          "x": 271.78000000000003,
+          "y": 93.98
+        },
+        "J501_U1": {
+          "x": 373.38,
+          "y": 109.22
+        },
+        "J502_U1": {
+          "x": 375.92,
+          "y": 71.12
+        },
+        "J503_U1": {
+          "x": 101.6,
+          "y": 30.48
+        },
+        "L501_U1": {
+          "x": 233.68,
+          "y": 111.76
+        },
+        "R501_U1": {
+          "x": 106.68,
+          "y": 121.92
+        },
+        "R502_U1": {
+          "x": 124.46000000000001,
+          "y": 121.92
+        },
+        "R503_U1": {
+          "x": 350.52,
+          "y": 38.1
+        },
+        "R504_U1": {
+          "x": 401.32,
+          "y": 38.1
+        },
+        "R505_U1": {
+          "x": 254.0,
+          "y": 38.1
+        },
+        "R506_U1": {
+          "x": 271.78000000000003,
+          "y": 38.1
+        },
+        "R507_U1": {
+          "x": 88.9,
+          "y": 78.74
+        },
+        "R508_U1": {
+          "x": 401.32,
+          "y": 96.52
+        },
+        "SW501_U1": {
+          "x": 375.92,
+          "y": 30.48
+        },
+        "SW502_U1": {
+          "x": 116.84,
+          "y": 73.66
+        },
+        "U502_U1": {
+          "x": 302.26,
+          "y": 101.6
+        },
+        "U503_U1": {
+          "x": 154.94,
+          "y": 33.02
+        },
+        "U504_U1": {
+          "x": 45.72,
+          "y": 73.66
+        },
+        "U505_U1": {
+          "x": 302.26,
+          "y": 43.18
+        },
+        "U506_U1": {
+          "x": 215.9,
+          "y": 45.72
+        }
+      },
+      "rendered_validation": {
+        "clearance_pairs": [],
+        "clearance_violation_count": 0,
+        "item_count": 36,
+        "legal": true,
+        "overflow_count": 0,
+        "overflow_items": [],
+        "overlap_count": 0,
+        "overlap_pairs": [],
+        "score": 97.84,
+        "threshold_met": true
+      },
+      "sheet": "A3",
+      "sheet_dimensions": [
+        420.0,
+        297.0
+      ],
+      "spacing": 5.38949197574291,
+      "threshold_met": true
+    },
+    "esp32_mesh_network": {
+      "algorithm": "professional",
+      "attempts": 1,
+      "circuit": "esp32_mesh_network",
+      "config": {
+        "algorithm": "professional",
+        "expansion_factor": 1.25,
+        "grid_size": 2.54,
+        "group_spacing": 12.7,
+        "max_retries": 4,
+        "max_sheet_size": "A1",
+        "max_signal_fanout": 12,
+        "min_spacing": 5.08,
+        "quality_threshold": 85.0,
+        "route_wires": false,
+        "target_utilization": 0.65,
+        "wire_bend_penalty": 5.0,
+        "wire_clearance": 1.27,
+        "wire_crossing_penalty": 25.0,
+        "wire_grid_size": 1.27
+      },
+      "metrics": {
+        "clearance_violations": 0,
+        "estimated_wire_length": 0,
+        "item_count": 7,
+        "legal": true,
+        "overflow_count": 0,
+        "overlap_area": 0.0,
+        "overlap_count": 0,
+        "score": 100.0,
+        "utilization": 0.5235
+      },
+      "positions": {
+        "SHEET_0_Sensor_Node_1": {
+          "x": 43.18,
+          "y": 40.64
+        },
+        "SHEET_1_Sensor_Node_2": {
+          "x": 114.3,
+          "y": 40.64
+        },
+        "SHEET_2_Sensor_Node_3": {
+          "x": 185.42000000000002,
+          "y": 40.64
+        },
+        "SHEET_3_Sensor_Node_4": {
+          "x": 43.18,
+          "y": 106.68
+        },
+        "SHEET_4_Sensor_Node_5": {
+          "x": 114.3,
+          "y": 106.68
+        },
+        "SHEET_5_Gateway_1": {
+          "x": 254.0,
+          "y": 43.18
+        },
+        "SHEET_6_Gateway_2": {
+          "x": 182.88,
+          "y": 111.76
+        }
+      },
+      "rendered_validation": {
+        "clearance_pairs": [],
+        "clearance_violation_count": 0,
+        "item_count": 7,
+        "legal": true,
+        "overflow_count": 0,
+        "overflow_items": [],
+        "overlap_count": 0,
+        "overlap_pairs": [],
+        "score": 100.0,
+        "threshold_met": true
+      },
+      "sheet": "A4",
+      "sheet_dimensions": [
+        297.0,
+        210.0
+      ],
+      "spacing": 9.739756484378859,
+      "threshold_met": true
+    }
+  }
+}

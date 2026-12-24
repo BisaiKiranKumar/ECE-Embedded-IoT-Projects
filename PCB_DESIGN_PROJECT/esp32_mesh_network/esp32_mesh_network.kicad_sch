@@ -1,0 +1,359 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "7c2c6510-e283-48ef-a48d-1f0700630e8a")
+	(paper "A4")
+	(title_block
+		(title "esp32_mesh_network")
+	)
+	(lib_symbols)
+	(text_box "ESP32 wireless mesh sensor network. Five identical battery-powered sensor-node sheets (Sensor_Node_1..5) and two redundant gateway sheets (Gateway_1..2). Each sheet is an independent board: local labels keep GND and 3V3 isolated per sheet."
+		(exclude_from_sim no)
+		(at 184 110 0)
+		(size 80 30)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
+		)
+		(uuid "6ff39151-eaa3-4f3b-8419-0d3bde89ee91")
+	)
+	(sheet
+		(at 86.36 80.01)
+		(size 30.48 53.34)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4499baf5-1953-4c05-bd13-e188f260fdc6")
+		(property "Sheetname" "Sensor_Node_5"
+			(at 86.36 79.2984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sensor_Node_5.kicad_sch"
+			(at 86.36 133.9346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "esp32_mesh_network"
+				(path "/7c2c6510-e283-48ef-a48d-1f0700630e8a"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 156.21 81.28)
+		(size 25.4 60.96)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "690c8cbf-7d3a-470c-8cd2-472c7f7486c5")
+		(property "Sheetname" "Gateway_2"
+			(at 156.21 80.5684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Gateway_2.kicad_sch"
+			(at 156.21 142.8246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "esp32_mesh_network"
+				(path "/7c2c6510-e283-48ef-a48d-1f0700630e8a"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 157.48 13.97)
+		(size 30.48 53.34)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7cb2ff4b-e66a-4fe7-8dda-0155d41210e3")
+		(property "Sheetname" "Sensor_Node_3"
+			(at 157.48 13.2584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sensor_Node_3.kicad_sch"
+			(at 157.48 67.8946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "esp32_mesh_network"
+				(path "/7c2c6510-e283-48ef-a48d-1f0700630e8a"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 86.36 13.97)
+		(size 30.48 53.34)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "84755560-ea5e-4f75-8a92-6a49fa742e63")
+		(property "Sheetname" "Sensor_Node_2"
+			(at 86.36 13.2584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sensor_Node_2.kicad_sch"
+			(at 86.36 67.8946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "esp32_mesh_network"
+				(path "/7c2c6510-e283-48ef-a48d-1f0700630e8a"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 80.01)
+		(size 30.48 53.34)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "873d2322-5f3b-4b70-b095-7b3b63de58e8")
+		(property "Sheetname" "Sensor_Node_4"
+			(at 15.24 79.2984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sensor_Node_4.kicad_sch"
+			(at 15.24 133.9346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "esp32_mesh_network"
+				(path "/7c2c6510-e283-48ef-a48d-1f0700630e8a"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 227.33 12.7)
+		(size 25.4 60.96)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e1f2dd1c-ae2e-4208-aa6b-ba07af32dd39")
+		(property "Sheetname" "Gateway_1"
+			(at 227.33 11.9884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Gateway_1.kicad_sch"
+			(at 227.33 74.2446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "esp32_mesh_network"
+				(path "/7c2c6510-e283-48ef-a48d-1f0700630e8a"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 13.97)
+		(size 30.48 53.34)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f3486d60-440e-49f1-8663-5e5195d03a57")
+		(property "Sheetname" "Sensor_Node_1"
+			(at 15.24 13.2584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sensor_Node_1.kicad_sch"
+			(at 15.24 67.8946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "esp32_mesh_network"
+				(path "/7c2c6510-e283-48ef-a48d-1f0700630e8a"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

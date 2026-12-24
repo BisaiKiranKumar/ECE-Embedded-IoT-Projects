@@ -1,0 +1,6513 @@
+(export
+	(version "E")
+	(design
+		(source "/home/kiran_kumar/Intelligent_Systems_IoT/esp32_smart_plug/generated/esp32_smart_plug/esp32_smart_plug.kicad_sch")
+		(date "2026-12-22T06:34:53")
+		(tool "Eeschema 10.0.9-10.0.9~ubuntu24.04.1")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "esp32_smart_plug")
+				(company)
+				(rev)
+				(date)
+				(source "esp32_smart_plug.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "2")
+			(name "/mcu/")
+			(tstamps "/306f912b-70ff-4af6-b73e-0265d318d041/")
+			(title_block
+				(title "esp32_smart_plug")
+				(company)
+				(rev)
+				(date)
+				(source "mcu.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "3")
+			(name "/power_supply/")
+			(tstamps "/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f/")
+			(title_block
+				(title "esp32_smart_plug")
+				(company)
+				(rev)
+				(date)
+				(source "power_supply.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "4")
+			(name "/power_meter/")
+			(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			(title_block
+				(title "esp32_smart_plug")
+				(company)
+				(rev)
+				(date)
+				(source "power_meter.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "5")
+			(name "/relay_control/")
+			(tstamps "/884fbca1-cc42-4063-8f38-4c3c82d23701/")
+			(title_block
+				(title "esp32_smart_plug")
+				(company)
+				(rev)
+				(date)
+				(source "relay_control.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "6")
+			(name "/ac_safety/")
+			(tstamps "/134eb756-d854-4607-8e89-c7589d5f32c8/")
+			(title_block
+				(title "esp32_smart_plug")
+				(company)
+				(rev)
+				(date)
+				(source "ac_safety.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "1uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "mcu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "mcu.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/mcu/")
+				(tstamps "/306f912b-70ff-4af6-b73e-0265d318d041/")
+			)
+			(tstamps "9f16f03c-841c-4c70-ad3c-ddf6670471ba")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "10uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "mcu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "mcu.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/mcu/")
+				(tstamps "/306f912b-70ff-4af6-b73e-0265d318d041/")
+			)
+			(tstamps "7cb0f306-a261-4782-b3b7-f651cea1e773")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "mcu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "mcu.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/mcu/")
+				(tstamps "/306f912b-70ff-4af6-b73e-0265d318d041/")
+			)
+			(tstamps "86f7458b-58f8-4a60-99fe-4bbb5d673a5f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "mcu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "mcu.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/mcu/")
+				(tstamps "/306f912b-70ff-4af6-b73e-0265d318d041/")
+			)
+			(tstamps "d40951ec-fe73-42e5-9ba6-8c744e36e197")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "UART")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x04")
+				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "mcu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "mcu.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/mcu/")
+				(tstamps "/306f912b-70ff-4af6-b73e-0265d318d041/")
+			)
+			(tstamps "69cf8511-4051-43d0-838d-a96ba9cd591a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "mcu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "mcu.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/mcu/")
+				(tstamps "/306f912b-70ff-4af6-b73e-0265d318d041/")
+			)
+			(tstamps "0d5f20ae-f481-46e4-a8b6-bfb9e8a03610")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "mcu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "mcu.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/mcu/")
+				(tstamps "/306f912b-70ff-4af6-b73e-0265d318d041/")
+			)
+			(tstamps "d4bb36ba-84e2-41c9-a171-37a834009ad9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "470")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "mcu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "mcu.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/mcu/")
+				(tstamps "/306f912b-70ff-4af6-b73e-0265d318d041/")
+			)
+			(tstamps "be420e51-e7c1-4782-8a62-434f6b24f2c2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "470")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "mcu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "mcu.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/mcu/")
+				(tstamps "/306f912b-70ff-4af6-b73e-0265d318d041/")
+			)
+			(tstamps "2d3a4e15-bcea-40d6-8b05-3844ece210b9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1")
+			(value "EN")
+			(footprint "Button_Switch_THT:SW_PUSH_6mm")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Button_Switch_THT:SW_PUSH_6mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "mcu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "mcu.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/mcu/")
+				(tstamps "/306f912b-70ff-4af6-b73e-0265d318d041/")
+			)
+			(tstamps "36ca9314-8c21-4810-a9fd-c1f7ae1aca31")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW2")
+			(value "BOOT")
+			(footprint "Button_Switch_THT:SW_PUSH_6mm")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Button_Switch_THT:SW_PUSH_6mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "mcu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "mcu.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/mcu/")
+				(tstamps "/306f912b-70ff-4af6-b73e-0265d318d041/")
+			)
+			(tstamps "89366cba-f50e-45c9-8f30-1317ea75e8e5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "ESP32-WROOM-32E")
+			(footprint "RF_Module:ESP32-WROOM-32D")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "RF_Module:ESP32-WROOM-32D")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "RF_Module")
+				(part "ESP32-WROOM-32E")
+				(description "RF Module, ESP32-D0WD-V3 SoC, without PSRAM, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "mcu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "mcu.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "RF Radio BT ESP ESP32 Espressif onboard PCB antenna")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "ESP32?WROOM?32D*")
+			)
+			(sheetpath
+				(names "/mcu/")
+				(tstamps "/306f912b-70ff-4af6-b73e-0265d318d041/")
+			)
+			(tstamps "cb385486-4c74-4b70-8ca1-ae8607d45321")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C6")
+			(value "470uF")
+			(footprint "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_supply")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_supply.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/power_supply/")
+				(tstamps "/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f/")
+			)
+			(tstamps "cbebe3fa-44d2-4116-9f55-d139733834ec")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C7")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_supply")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_supply.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/power_supply/")
+				(tstamps "/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f/")
+			)
+			(tstamps "3f9cc0df-9770-4e66-9459-b130ebe255c4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C8")
+			(value "10uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_supply")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_supply.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/power_supply/")
+				(tstamps "/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f/")
+			)
+			(tstamps "7471965a-fa36-49d8-9b8b-c9132886370d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C9")
+			(value "22uF")
+			(footprint "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_supply")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_supply.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/power_supply/")
+				(tstamps "/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f/")
+			)
+			(tstamps "2735533b-da74-45fd-8480-04cc0fae83fb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C10")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_supply")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_supply.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/power_supply/")
+				(tstamps "/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f/")
+			)
+			(tstamps "9fbe5189-b8ed-41b1-a73b-ab574c84914f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "HLK-PM01")
+			(footprint "Converter_ACDC:Converter_ACDC_Hi-Link_HLK-PMxx")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Converter_ACDC:Converter_ACDC_Hi-Link_HLK-PMxx")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Converter_ACDC")
+				(part "HLK-PM01")
+				(description "Compact AC/DC board mount power module 3W 5V")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_supply")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_supply.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "AC/DC module power supply")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Converter*ACDC*Hi?Link*HLK?PM*")
+			)
+			(sheetpath
+				(names "/power_supply/")
+				(tstamps "/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f/")
+			)
+			(tstamps "f5931ac1-91c4-4fb8-9f04-9feb4f9d4c96")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U3")
+			(value "AMS1117-3.3")
+			(footprint "Package_TO_SOT_SMD:SOT-223-3_TabPin2")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-223-3_TabPin2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Regulator_Linear")
+				(part "AMS1117-3.3")
+				(description "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_supply")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_supply.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "linear regulator ldo fixed positive")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?223*TabPin2*")
+			)
+			(sheetpath
+				(names "/power_supply/")
+				(tstamps "/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f/")
+			)
+			(tstamps "6ac1c5d0-171c-49d8-ada2-88c9b6001744")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C11")
+			(value "33nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "49b97b2f-716a-472c-9a36-a7fed9edc0c4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C12")
+			(value "33nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "beac824d-720b-4c70-9ff5-ff45a0809b8e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C13")
+			(value "33nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "94e4cf76-ae4b-4f02-b1c8-8a2764cb59e5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C14")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "e0116787-8af7-4e6c-a01d-90cf7f0b5160")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C15")
+			(value "10uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "401855e3-5f7e-457a-a60f-e73a044d9fe2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C16")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "0fc3d9b9-3228-445b-94e0-785aaa3aca57")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C17")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "381843df-e0c9-4ac1-91eb-051fdc5735ec")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C18")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "a54571df-afd4-47e8-b167-e80c6c811651")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "1mR")
+			(footprint "Resistor_SMD:R_2512_6332Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "e321866b-05a9-475a-aee9-170342598bee")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "330k")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "8f1b4491-b17d-40e6-a2df-79ce8a96cee1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R9")
+			(value "330k")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "8cfd8f3f-b4b7-4974-9c1c-f58ed1ee3479")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R10")
+			(value "330k")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "eee99d55-54da-4eb1-a1ab-1f6f645268e2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R11")
+			(value "330k")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "ef3fc8bb-6aa9-4559-92fa-7050c1876641")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R12")
+			(value "330k")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "6df5100d-f12c-4cc2-b43a-68e0b50067a3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R13")
+			(value "330k")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "2f7508a0-5d32-4868-bb4f-413909531b5b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R14")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "dc97cbc5-ea62-4e5d-b4bd-5c58859102f3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R15")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "08c10bfb-c037-4ce7-96ed-486a134dc14d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R16")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "8fdeeb1c-eab9-4948-a60f-de8425b4ce31")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R17")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "ffbd9c3b-819d-4950-91f5-1310c47f032f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U4")
+			(value "BL0937")
+			(footprint "Package_SO:SOP-8_3.9x4.9mm_P1.27mm")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Package_SO:SOP-8_3.9x4.9mm_P1.27mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Sensor")
+				(part "BL0937")
+				(description "Single Phase Energy Meter IC with Integrated Oscillator, SOP-8")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "current sensor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOP*3.9x4.9mm*P1.27mm*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "042269ea-6ea6-4c4c-849c-e2f843c56e06")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U5")
+			(value "Si8641BB-B-IS")
+			(footprint "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Isolator")
+				(part "Si8641BB-B-IS")
+				(description "Low-Power Quad-Channel Digital Isolator, 150Mbps, 2.5-5.5V, 2.5kV isolation, Fail-Safe Low, SOIC-16W")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "4Ch 3In 1Out Quad Digital Isolator 150Mbps")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOIC*7.5x10.3mm*P1.27mm*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "4d2a9512-5c9b-404c-9572-751530135f9c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "15")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U6")
+			(value "MEE1S0503SC")
+			(footprint "Converter_DCDC:Converter_DCDC_Murata_MEE1SxxxxSC_THT")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Converter_DCDC:Converter_DCDC_Murata_MEE1SxxxxSC_THT")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Converter_DCDC")
+				(part "MEE1S0503SC")
+				(description "1W, 1000 VDC isolated DC/DC converter, 5V input, 3V3 output, SIP")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "power_meter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power_meter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "murata DC/DC isolated converter")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Converter*DCDC*Murata*MEE1SxxxxSC*THT*")
+			)
+			(sheetpath
+				(names "/power_meter/")
+				(tstamps "/63c755bf-0504-49dd-b347-e99bf17d5180/")
+			)
+			(tstamps "d29fbc82-d862-4518-bf35-301802fda793")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "1N4007")
+			(footprint "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/884fbca1-cc42-4063-8f38-4c3c82d23701")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D")
+				(description "Diode")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/884fbca1-cc42-4063-8f38-4c3c82d23701")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "relay_control")
+			)
+			(property
+				(name "Sheetfile")
+				(value "relay_control.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/relay_control/")
+				(tstamps "/884fbca1-cc42-4063-8f38-4c3c82d23701/")
+			)
+			(tstamps "3befdaa5-2fdd-4e61-8a82-38aba9cb1274")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "LED")
+			(footprint "LED_SMD:LED_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/884fbca1-cc42-4063-8f38-4c3c82d23701")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "LED_SMD:LED_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/884fbca1-cc42-4063-8f38-4c3c82d23701")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "relay_control")
+			)
+			(property
+				(name "Sheetfile")
+				(value "relay_control.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/relay_control/")
+				(tstamps "/884fbca1-cc42-4063-8f38-4c3c82d23701/")
+			)
+			(tstamps "0e8380a8-647c-4045-8893-0d8dcf05e0cd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "K1")
+			(value "G5LE-1 DC5")
+			(footprint "Relay_THT:Relay_SPDT_Omron-G5LE-1")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/884fbca1-cc42-4063-8f38-4c3c82d23701")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Relay_THT:Relay_SPDT_Omron-G5LE-1")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Relay")
+				(part "G5LE-1")
+				(description "Omron G5LE relay, Miniature Single Pole, SPDT, 10A")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/884fbca1-cc42-4063-8f38-4c3c82d23701")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "relay_control")
+			)
+			(property
+				(name "Sheetfile")
+				(value "relay_control.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Miniature Single Pole Relay")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Relay*SPDT*Omron*G5LE?1*")
+			)
+			(sheetpath
+				(names "/relay_control/")
+				(tstamps "/884fbca1-cc42-4063-8f38-4c3c82d23701/")
+			)
+			(tstamps "c2f5b6d5-8e9c-405c-94a9-52f4ceddf6f7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q1")
+			(value "S8050")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/884fbca1-cc42-4063-8f38-4c3c82d23701")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "S8050")
+				(description "0.7A Ic, 20V Vce, Low Voltage High Current NPN Transistor, TO-92")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/884fbca1-cc42-4063-8f38-4c3c82d23701")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "relay_control")
+			)
+			(property
+				(name "Sheetfile")
+				(value "relay_control.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "S8050 NPN Low Voltage High Current Transistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO?92*")
+			)
+			(sheetpath
+				(names "/relay_control/")
+				(tstamps "/884fbca1-cc42-4063-8f38-4c3c82d23701/")
+			)
+			(tstamps "ff5d4be3-87e7-4238-95ab-5b1e6fa39fcd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/884fbca1-cc42-4063-8f38-4c3c82d23701")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/884fbca1-cc42-4063-8f38-4c3c82d23701")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "relay_control")
+			)
+			(property
+				(name "Sheetfile")
+				(value "relay_control.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/relay_control/")
+				(tstamps "/884fbca1-cc42-4063-8f38-4c3c82d23701/")
+			)
+			(tstamps "275d2601-a02d-4513-a29c-a159e8444cd3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "330")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/884fbca1-cc42-4063-8f38-4c3c82d23701")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/884fbca1-cc42-4063-8f38-4c3c82d23701")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "relay_control")
+			)
+			(property
+				(name "Sheetfile")
+				(value "relay_control.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/relay_control/")
+				(tstamps "/884fbca1-cc42-4063-8f38-4c3c82d23701/")
+			)
+			(tstamps "fe9a35f0-099b-49fd-8051-f50485bd3354")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R18")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/884fbca1-cc42-4063-8f38-4c3c82d23701")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/884fbca1-cc42-4063-8f38-4c3c82d23701")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "relay_control")
+			)
+			(property
+				(name "Sheetfile")
+				(value "relay_control.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/relay_control/")
+				(tstamps "/884fbca1-cc42-4063-8f38-4c3c82d23701/")
+			)
+			(tstamps "315c123b-2597-4070-b785-b0204ddc73d6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F1")
+			(value "F1A 250V")
+			(footprint "Fuse:Fuse_Littelfuse-NANO2-451_453")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/134eb756-d854-4607-8e89-c7589d5f32c8")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Fuse:Fuse_Littelfuse-NANO2-451_453")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "Fuse")
+				(description "Fuse")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/134eb756-d854-4607-8e89-c7589d5f32c8")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "ac_safety")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ac_safety.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "fuse")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*Fuse*")
+			)
+			(sheetpath
+				(names "/ac_safety/")
+				(tstamps "/134eb756-d854-4607-8e89-c7589d5f32c8/")
+			)
+			(tstamps "bf4bfb5e-383f-4cd3-bcd2-2d3b70f6ea57")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "AC IN")
+			(footprint "TerminalBlock:TerminalBlock_bornier-2_P5.08mm")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/134eb756-d854-4607-8e89-c7589d5f32c8")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "TerminalBlock:TerminalBlock_bornier-2_P5.08mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "Screw_Terminal_01x02")
+				(description "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/134eb756-d854-4607-8e89-c7589d5f32c8")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "ac_safety")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ac_safety.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "screw terminal")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TerminalBlock*:*")
+			)
+			(sheetpath
+				(names "/ac_safety/")
+				(tstamps "/134eb756-d854-4607-8e89-c7589d5f32c8/")
+			)
+			(tstamps "2c09dfd0-61f7-4946-a371-ca9ea23404ec")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "AC OUT")
+			(footprint "TerminalBlock:TerminalBlock_bornier-2_P5.08mm")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/134eb756-d854-4607-8e89-c7589d5f32c8")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "TerminalBlock:TerminalBlock_bornier-2_P5.08mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "Screw_Terminal_01x02")
+				(description "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/134eb756-d854-4607-8e89-c7589d5f32c8")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "ac_safety")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ac_safety.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "screw terminal")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TerminalBlock*:*")
+			)
+			(sheetpath
+				(names "/ac_safety/")
+				(tstamps "/134eb756-d854-4607-8e89-c7589d5f32c8/")
+			)
+			(tstamps "ed99cbef-44f6-4037-8b9b-81fac308f2f5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "RV1")
+			(value "275VAC MOV")
+			(footprint "Varistor:RV_Disc_D7mm_W3.4mm_P5mm")
+			(fields
+				(field
+					(name "hierarchy_path") "/cd6f48d9-edef-41da-875d-d283752e82b0/134eb756-d854-4607-8e89-c7589d5f32c8")
+				(field
+					(name "root_uuid") "cd6f48d9-edef-41da-875d-d283752e82b0")
+				(field
+					(name "project_name") "esp32_smart_plug")
+				(field
+					(name "Footprint") "Varistor:RV_Disc_D7mm_W3.4mm_P5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "Varistor")
+				(description "Voltage dependent resistor")
+			)
+			(property
+				(name "hierarchy_path")
+				(value "/cd6f48d9-edef-41da-875d-d283752e82b0/134eb756-d854-4607-8e89-c7589d5f32c8")
+			)
+			(property
+				(name "root_uuid")
+				(value "cd6f48d9-edef-41da-875d-d283752e82b0")
+			)
+			(property
+				(name "project_name")
+				(value "esp32_smart_plug")
+			)
+			(property
+				(name "Sheetname")
+				(value "ac_safety")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ac_safety.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "VDR resistance")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "RV_* Varistor*")
+			)
+			(sheetpath
+				(names "/ac_safety/")
+				(tstamps "/134eb756-d854-4607-8e89-c7589d5f32c8/")
+			)
+			(tstamps "e99a8a26-a749-445d-996d-c11fe80dad5b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector")
+			(part "Screw_Terminal_01x02")
+			(description "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "TerminalBlock*:*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Screw_Terminal_01x02")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x04")
+			(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x04")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Converter_ACDC")
+			(part "HLK-PM01")
+			(description "Compact AC/DC board mount power module 3W 5V")
+			(docs "https://h.hlktech.com/download/ACDC%E7%94%B5%E6%BA%90%E6%A8%A1%E5%9D%973W%E7%B3%BB%E5%88%97/1/%E6%B5%B7%E5%87%8C%E7%A7%913W%E7%B3%BB%E5%88%97%E7%94%B5%E6%BA%90%E6%A8%A1%E5%9D%97%E8%A7%84%E6%A0%BC%E4%B9%A6V2.8.pdf")
+			(footprints
+				(fp "Converter*ACDC*Hi?Link*HLK?PM*")
+			)
+			(fields
+				(field
+					(name "Reference") "PS")
+				(field
+					(name "Value") "HLK-PM01")
+				(field
+					(name "Footprint") "Converter_ACDC:Converter_ACDC_Hi-Link_HLK-PMxx")
+				(field
+					(name "Datasheet") "https://h.hlktech.com/download/ACDC%E7%94%B5%E6%BA%90%E6%A8%A1%E5%9D%973W%E7%B3%BB%E5%88%97/1/%E6%B5%B7%E5%87%8C%E7%A7%913W%E7%B3%BB%E5%88%97%E7%94%B5%E6%BA%90%E6%A8%A1%E5%9D%97%E8%A7%84%E6%A0%BC%E4%B9%A6V2.8.pdf")
+				(field
+					(name "Description") "Compact AC/DC board mount power module 3W 5V")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "AC/L")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "AC/N")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "-Vout")
+					(type "power_out")
+				)
+				(pin
+					(num "4")
+					(name "+Vout")
+					(type "power_out")
+				)
+			)
+		)
+		(libpart
+			(lib "Converter_DCDC")
+			(part "MEE1S0503SC")
+			(description "1W, 1000 VDC isolated DC/DC converter, 5V input, 3V3 output, SIP")
+			(docs "https://power.murata.com/pub/data/power/ncl/kdc_mee1.pdf")
+			(footprints
+				(fp "Converter*DCDC*Murata*MEE1SxxxxSC*THT*")
+			)
+			(fields
+				(field
+					(name "Reference") "PS")
+				(field
+					(name "Value") "MEE1S0503SC")
+				(field
+					(name "Footprint") "Converter_DCDC:Converter_DCDC_Murata_MEE1SxxxxSC_THT")
+				(field
+					(name "Datasheet") "https://power.murata.com/pub/data/power/ncl/kdc_mee1.pdf")
+				(field
+					(name "Description") "1W, 1000 VDC isolated DC/DC converter, 5V input, 3V3 output, SIP")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "-Vin")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "+Vin")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "-Vout")
+					(type "power_out")
+				)
+				(pin
+					(num "4")
+					(name "+Vout")
+					(type "power_out")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C_Polarized")
+			(description "Polarized capacitor")
+			(footprints
+				(fp "CP_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C_Polarized")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "D")
+			(description "Diode")
+			(footprints
+				(fp "TO-???*")
+				(fp "*_Diode_*")
+				(fp "*SingleDiode*")
+				(fp "D_*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Diode")
+				(field
+					(name "Sim.Device") "D")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "Fuse")
+			(description "Fuse")
+			(footprints
+				(fp "*Fuse*")
+			)
+			(fields
+				(field
+					(name "Reference") "F")
+				(field
+					(name "Value") "Fuse")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Fuse")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "LED")
+			(description "Light emitting diode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "Varistor")
+			(description "Voltage dependent resistor")
+			(footprints
+				(fp "RV_*")
+				(fp "Varistor*")
+			)
+			(fields
+				(field
+					(name "Reference") "RV")
+				(field
+					(name "Value") "Varistor")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Voltage dependent resistor")
+				(field
+					(name "Sim.Name") "kicad_builtin_varistor")
+				(field
+					(name "Sim.Device") "SUBCKT")
+				(field
+					(name "Sim.Pins") "1=A 2=B")
+				(field
+					(name "Sim.Params") "threshold=1k")
+				(field
+					(name "Sim.Library") "${KICAD7_SYMBOL_DIR}/Simulation_SPICE.sp")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Isolator")
+			(part "Si8641BB-B-IS")
+			(description "Low-Power Quad-Channel Digital Isolator, 150Mbps, 2.5-5.5V, 2.5kV isolation, Fail-Safe Low, SOIC-16W")
+			(docs "https://www.silabs.com/documents/public/data-sheets/si864x-datasheet.pdf")
+			(footprints
+				(fp "SOIC*7.5x10.3mm*P1.27mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "Si8641BB-B-IS")
+				(field
+					(name "Footprint") "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm")
+				(field
+					(name "Datasheet") "https://www.silabs.com/documents/public/data-sheets/si864x-datasheet.pdf")
+				(field
+					(name "Description") "Low-Power Quad-Channel Digital Isolator, 150Mbps, 2.5-5.5V, 2.5kV isolation, Fail-Safe Low, SOIC-16W")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VDD1")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "GND1")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "A1")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "A2")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "A3")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "A4")
+					(type "output")
+				)
+				(pin
+					(num "7")
+					(name "EN1")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "GND1")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "GND2")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "EN2")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "B4")
+					(type "input")
+				)
+				(pin
+					(num "12")
+					(name "B3")
+					(type "output")
+				)
+				(pin
+					(num "13")
+					(name "B2")
+					(type "output")
+				)
+				(pin
+					(num "14")
+					(name "B1")
+					(type "output")
+				)
+				(pin
+					(num "15")
+					(name "GND2")
+					(type "power_in")
+				)
+				(pin
+					(num "16")
+					(name "VDD2")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "RF_Module")
+			(part "ESP32-WROOM-32E")
+			(description "RF Module, ESP32-D0WD-V3 SoC, without PSRAM, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD")
+			(docs "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf")
+			(footprints
+				(fp "ESP32?WROOM?32D*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "ESP32-WROOM-32E")
+				(field
+					(name "Footprint") "RF_Module:ESP32-WROOM-32D")
+				(field
+					(name "Datasheet") "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf")
+				(field
+					(name "Description") "RF Module, ESP32-D0WD-V3 SoC, without PSRAM, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "SENSOR_VP")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "SENSOR_VN")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "IO34")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "IO35")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "IO32")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "IO33")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "IO25")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "IO26")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "IO27")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "IO14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "IO12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "IO13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "17")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "18")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "19")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "20")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "21")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "22")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "23")
+					(name "IO15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "24")
+					(name "IO2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "25")
+					(name "IO0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "26")
+					(name "IO4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "27")
+					(name "IO16")
+					(type "bidirectional")
+				)
+				(pin
+					(num "28")
+					(name "IO17")
+					(type "bidirectional")
+				)
+				(pin
+					(num "29")
+					(name "IO5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "30")
+					(name "IO18")
+					(type "bidirectional")
+				)
+				(pin
+					(num "31")
+					(name "IO19")
+					(type "bidirectional")
+				)
+				(pin
+					(num "32")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "33")
+					(name "IO21")
+					(type "bidirectional")
+				)
+				(pin
+					(num "34")
+					(name "RXD0/IO3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "35")
+					(name "TXD0/IO1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "36")
+					(name "IO22")
+					(type "bidirectional")
+				)
+				(pin
+					(num "37")
+					(name "IO23")
+					(type "bidirectional")
+				)
+				(pin
+					(num "38")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "39")
+					(name "GND")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Regulator_Linear")
+			(part "AMS1117-3.3")
+			(description "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223")
+			(docs "http://www.advanced-monolithic.com/pdf/ds1117.pdf")
+			(footprints
+				(fp "SOT?223*TabPin2*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "AMS1117-3.3")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-223-3_TabPin2")
+				(field
+					(name "Datasheet") "http://www.advanced-monolithic.com/pdf/ds1117.pdf")
+				(field
+					(name "Description") "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "VO")
+					(type "power_out")
+				)
+				(pin
+					(num "3")
+					(name "VI")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Relay")
+			(part "G5LE-1")
+			(description "Omron G5LE relay, Miniature Single Pole, SPDT, 10A")
+			(docs "http://www.omron.com/ecb/products/pdf/en-g5le.pdf")
+			(footprints
+				(fp "Relay*SPDT*Omron*G5LE?1*")
+			)
+			(fields
+				(field
+					(name "Reference") "K")
+				(field
+					(name "Value") "G5LE-1")
+				(field
+					(name "Footprint") "Relay_THT:Relay_SPDT_Omron-G5LE-1")
+				(field
+					(name "Datasheet") "http://www.omron.com/ecb/products/pdf/en-g5le.pdf")
+				(field
+					(name "Description") "Omron G5LE relay, Miniature Single Pole, SPDT, 10A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Sensor")
+			(part "BL0937")
+			(description "Single Phase Energy Meter IC with Integrated Oscillator, SOP-8")
+			(docs "http://www.belling.com.cn/media/file_object/bel_product/BL0937/datasheet/BL0937_V1.02_en.pdf")
+			(footprints
+				(fp "SOP*3.9x4.9mm*P1.27mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "BL0937")
+				(field
+					(name "Footprint") "Package_SO:SOP-8_3.9x4.9mm_P1.27mm")
+				(field
+					(name "Datasheet") "http://www.belling.com.cn/media/file_object/bel_product/BL0937/datasheet/BL0937_V1.02_en.pdf")
+				(field
+					(name "Description") "Single Phase Energy Meter IC with Integrated Oscillator, SOP-8")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "IP")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "IN")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "VP")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "CF")
+					(type "output")
+				)
+				(pin
+					(num "7")
+					(name "CF1")
+					(type "output")
+				)
+				(pin
+					(num "8")
+					(name "SEL")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "Switch")
+			(part "SW_Push")
+			(description "Push button switch, generic, two pins")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "SW_Push")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Push button switch, generic, two pins")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Transistor_BJT")
+			(part "S8050")
+			(description "0.7A Ic, 20V Vce, Low Voltage High Current NPN Transistor, TO-92")
+			(docs "http://www.unisonic.com.tw/datasheet/S8050.pdf")
+			(footprints
+				(fp "TO?92*")
+			)
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "S8050")
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+				(field
+					(name "Datasheet") "http://www.unisonic.com.tw/datasheet/S8050.pdf")
+				(field
+					(name "Description") "0.7A Ic, 20V Vce, Low Voltage High Current NPN Transistor, TO-92")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "E")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "B")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "C")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector")
+			(uri "/usr/share/kicad/symbols/Connector.kicad_sym")
+		)
+		(library
+			(logical "Connector_Generic")
+			(uri "/usr/share/kicad/symbols/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Converter_ACDC")
+			(uri "/usr/share/kicad/symbols/Converter_ACDC.kicad_sym")
+		)
+		(library
+			(logical "Converter_DCDC")
+			(uri "/usr/share/kicad/symbols/Converter_DCDC.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "/usr/share/kicad/symbols/Device.kicad_sym")
+		)
+		(library
+			(logical "Isolator")
+			(uri "/usr/share/kicad/symbols/Isolator.kicad_sym")
+		)
+		(library
+			(logical "RF_Module")
+			(uri "/usr/share/kicad/symbols/RF_Module.kicad_sym")
+		)
+		(library
+			(logical "Regulator_Linear")
+			(uri "/usr/share/kicad/symbols/Regulator_Linear.kicad_sym")
+		)
+		(library
+			(logical "Relay")
+			(uri "/usr/share/kicad/symbols/Relay.kicad_sym")
+		)
+		(library
+			(logical "Sensor")
+			(uri "/usr/share/kicad/symbols/Sensor.kicad_sym")
+		)
+		(library
+			(logical "Switch")
+			(uri "/usr/share/kicad/symbols/Switch.kicad_sym")
+		)
+		(library
+			(logical "Transistor_BJT")
+			(uri "/usr/share/kicad/symbols/Transistor_BJT.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+5V")
+			(class "Default")
+			(node
+				(ref "C6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "K1")
+				(pin "5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "+Vout_4")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U3")
+				(pin "3")
+				(pinfunction "VI_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U6")
+				(pin "2")
+				(pinfunction "+Vin_2")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "2")
+			(name "/AC_L_FUSED")
+			(class "Default")
+			(node
+				(ref "F1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "K1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "RV1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "AC/L_1")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "3")
+			(name "/AC_L_OUT")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "K1")
+				(pin "3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/AC_N")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "RV1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "AC/N_2")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "5")
+			(name "/CF1_ISO")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "31")
+				(pinfunction "IO19_31")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U5")
+				(pin "13")
+				(pinfunction "B2_13")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "6")
+			(name "/CF_ISO")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "30")
+				(pinfunction "IO18_30")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U5")
+				(pin "14")
+				(pinfunction "B1_14")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "7")
+			(name "/LED_CTRL")
+			(class "Default")
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "36")
+				(pinfunction "IO22_36")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "8")
+			(name "/METER_GND")
+			(class "Default")
+			(node
+				(ref "C12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C14")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C16")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C18")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R17")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "5")
+				(pinfunction "GND_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "2")
+				(pinfunction "GND1_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "5")
+				(pinfunction "A3_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "8")
+				(pinfunction "GND1_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "3")
+				(pinfunction "-Vout_3")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "9")
+			(name "/RELAY_CTRL")
+			(class "Default")
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "IO32_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "10")
+			(name "/SEL_ISO")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "33")
+				(pinfunction "IO21_33")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U5")
+				(pin "11")
+				(pinfunction "B4_11")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "11")
+			(name "3V3")
+			(class "Default")
+			(node
+				(ref "C10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C17")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "VDD_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "2")
+				(pinfunction "VO_2")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U5")
+				(pin "10")
+				(pinfunction "EN2_10")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "16")
+				(pinfunction "VDD2_16")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "12")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C17")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "1")
+				(pinfunction "E_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R18")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "15")
+				(pinfunction "GND_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "38")
+				(pinfunction "GND_38")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "39")
+				(pinfunction "GND_39")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "-Vout_3")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U3")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "15")
+				(pinfunction "GND2_15")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "9")
+				(pinfunction "GND2_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "1")
+				(pinfunction "-Vin_1")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "13")
+			(name "Net-(D1-A)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "K1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "Net-(D2-A)")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "Net-(J1-Pin_2)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "Net-(J1-Pin_3)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "Net-(J2-Pin_1)")
+			(class "Default")
+			(node
+				(ref "F1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "Net-(Q1-B)")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R18")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "Net-(R8-Pad2)")
+			(class "Default")
+			(node
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "Net-(R10-Pad1)")
+			(class "Default")
+			(node
+				(ref "R10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "Net-(R10-Pad2)")
+			(class "Default")
+			(node
+				(ref "R10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "Net-(R11-Pad2)")
+			(class "Default")
+			(node
+				(ref "R11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "Net-(R12-Pad2)")
+			(class "Default")
+			(node
+				(ref "R12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "Net-(U1-EN)")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "EN_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "25")
+			(name "Net-(U1-IO0)")
+			(class "Default")
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "25")
+				(pinfunction "IO0_25")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "26")
+			(name "Net-(U1-RXD0{slash}IO3)")
+			(class "Default")
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "34")
+				(pinfunction "RXD0/IO3_34")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "27")
+			(name "Net-(U1-TXD0{slash}IO1)")
+			(class "Default")
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "35")
+				(pinfunction "TXD0/IO1_35")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "28")
+			(name "Net-(U4-CF)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "6")
+				(pinfunction "CF_6")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "3")
+				(pinfunction "A1_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "29")
+			(name "Net-(U4-CF1)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "7")
+				(pinfunction "CF1_7")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "4")
+				(pinfunction "A2_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "30")
+			(name "Net-(U4-IN)")
+			(class "Default")
+			(node
+				(ref "C11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "3")
+				(pinfunction "IN_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "31")
+			(name "Net-(U4-IP)")
+			(class "Default")
+			(node
+				(ref "C11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R15")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "2")
+				(pinfunction "IP_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "32")
+			(name "Net-(U4-SEL)")
+			(class "Default")
+			(node
+				(ref "R17")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "8")
+				(pinfunction "SEL_8")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "6")
+				(pinfunction "A4_6")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "33")
+			(name "Net-(U4-VDD)")
+			(class "Default")
+			(node
+				(ref "C14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C16")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C18")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "1")
+				(pinfunction "VDD_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "1")
+				(pinfunction "VDD1_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "7")
+				(pinfunction "EN1_7")
+				(pintype "input")
+			)
+			(node
+				(ref "U6")
+				(pin "4")
+				(pinfunction "+Vout_4")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "34")
+			(name "Net-(U4-VP)")
+			(class "Default")
+			(node
+				(ref "C13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "4")
+				(pinfunction "VP_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "35")
+			(name "unconnected-(K1-Pad4)")
+			(class "Default")
+			(node
+				(ref "K1")
+				(pin "4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "36")
+			(name "unconnected-(U1-IO2-Pad24)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "24")
+				(pinfunction "IO2_24")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "37")
+			(name "unconnected-(U1-IO4-Pad26)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "26")
+				(pinfunction "IO4_26")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "38")
+			(name "unconnected-(U1-IO5-Pad29)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "29")
+				(pinfunction "IO5_29")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "39")
+			(name "unconnected-(U1-IO12-Pad14)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "IO12_14")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "40")
+			(name "unconnected-(U1-IO13-Pad16)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "16")
+				(pinfunction "IO13_16")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "41")
+			(name "unconnected-(U1-IO14-Pad13)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "IO14_13")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "42")
+			(name "unconnected-(U1-IO15-Pad23)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "23")
+				(pinfunction "IO15_23")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "43")
+			(name "unconnected-(U1-IO16-Pad27)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "27")
+				(pinfunction "IO16_27")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "44")
+			(name "unconnected-(U1-IO17-Pad28)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "28")
+				(pinfunction "IO17_28")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "45")
+			(name "unconnected-(U1-IO23-Pad37)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "37")
+				(pinfunction "IO23_37")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "46")
+			(name "unconnected-(U1-IO25-Pad10)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "IO25_10")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "47")
+			(name "unconnected-(U1-IO26-Pad11)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "IO26_11")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "48")
+			(name "unconnected-(U1-IO27-Pad12)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "IO27_12")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "49")
+			(name "unconnected-(U1-IO33-Pad9)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "IO33_9")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "50")
+			(name "unconnected-(U1-IO34-Pad6)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "IO34_6")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "51")
+			(name "unconnected-(U1-IO35-Pad7)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "IO35_7")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "52")
+			(name "unconnected-(U1-NC-Pad17)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "17")
+				(pinfunction "NC_17")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "53")
+			(name "unconnected-(U1-NC-Pad18)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "18")
+				(pinfunction "NC_18")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "54")
+			(name "unconnected-(U1-NC-Pad19)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "19")
+				(pinfunction "NC_19")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "55")
+			(name "unconnected-(U1-NC-Pad20)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "20")
+				(pinfunction "NC_20")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "56")
+			(name "unconnected-(U1-NC-Pad21)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "21")
+				(pinfunction "NC_21")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "57")
+			(name "unconnected-(U1-NC-Pad22)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "22")
+				(pinfunction "NC_22")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "58")
+			(name "unconnected-(U1-NC-Pad32)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "32")
+				(pinfunction "NC_32")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "59")
+			(name "unconnected-(U1-SENSOR_VN-Pad5)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "SENSOR_VN_5")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "60")
+			(name "unconnected-(U1-SENSOR_VP-Pad4)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "SENSOR_VP_4")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "61")
+			(name "unconnected-(U5-B3-Pad12)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "12")
+				(pinfunction "B3_12")
+				(pintype "output+no_connect")
+			)
+		)
+	)
+)

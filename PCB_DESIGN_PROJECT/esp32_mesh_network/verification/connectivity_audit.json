@@ -1,0 +1,26 @@
+{
+  "children": [
+    "Sensor_Node_1",
+    "Sensor_Node_2",
+    "Sensor_Node_3",
+    "Sensor_Node_4",
+    "Sensor_Node_5",
+    "Gateway_1",
+    "Gateway_2"
+  ],
+  "physical_components_total": 234,
+  "physical_components_by_sheet": {
+    "Sensor_Node_1": 34,
+    "Sensor_Node_2": 34,
+    "Sensor_Node_3": 34,
+    "Sensor_Node_4": 34,
+    "Sensor_Node_5": 34,
+    "Gateway_1": 32,
+    "Gateway_2": 32
+  },
+  "canonical_nets_checked": 125,
+  "canonical_connections_checked": 715,
+  "exported_nets": 385,
+  "canonical_pwr_flag_symbols": 18,
+  "problems": []
+}
