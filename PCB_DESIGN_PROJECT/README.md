@@ -1,39 +1,41 @@
-<p align="center">
-  <img src="assets/banner.png" alt="Intelligent_Systems_IoT Banner" width="100%">
-</p>
+# ESP32 PCB Design Projects
 
-<h1 align="center">Intelligent_Systems_IoT</h1>
+This folder contains two 2-layer PCB hardware projects designed around the ESP32 microcontroller: the ESP32 Smart Plug and the ESP32 Mesh Network. Both designs focus on practical IoT hardware development, schematic capture, and PCB layout.
 
-<p align="center">
-  <b>2-Layer ESP32 Hardware & IoT PCB Designs — Built with Agent-EDA, KiCad, and Freerouting</b>
-</p>
+## Project Overview
 
-<p align="center">
-  <img src="https://img.shields.io/badge/KiCad-10-blue?style=flat-square" alt="KiCad">
-  <img src="https://img.shields.io/badge/Board-2--Layer%20PCB-green?style=flat-square" alt="2-Layer PCB">
-  <img src="https://img.shields.io/badge/MCU-ESP32-red?style=flat-square" alt="ESP32">
-  <img src="https://img.shields.io/badge/Workflow-Agent--EDA%20%7C%20Linux%20Ubuntu-lightgrey?style=flat-square" alt="Workflow">
-</p>
+These projects were developed to gain hands-on experience in embedded hardware and PCB design using the ESP32 ecosystem. The designs cover AC-to-DC power control and metering as well as wireless mesh network nodes and gateways.
 
----
+## Features
 
-## Overview
+- 2-layer PCB designs based on the ESP32
+- AC-to-DC power control and metering (ESP32 Smart Plug)
+- Wireless mesh network gateway and sensor nodes (ESP32 Mesh Network)
+- Schematic capture and layout verification
+- Design Rule Check (DRC) verified
 
-This folder contains two complete **2-layer PCB hardware projects** designed around the **ESP32** ecosystem. The schematics and design workflows were initiated on **Ubuntu Linux** using **Agent-EDA** (by BoltzPCB), followed by layout, autorouting via **Freerouting**, and Design Rule Check (DRC) verification in **KiCad**.
+## Technologies Used
 
-### Repository Structure
+- ESP32
+- Agent-EDA (Ubuntu Linux)
+- KiCad 10
+- Freerouting
 
-```text
-PCB_DESIGN_PROJECT/
-├── assets/
-│   ├── banner.png                  # Repository banner logo
-│   ├── smart_plug_3d.png           # 3D render of ESP32 Smart Plug
-│   └── mesh_network_3d.png         # 3D render of ESP32 Mesh Network
-├── esp32_smart_plug/               # AC-to-DC power control & metering PCB
-│   ├── schematics/
-│   └── pcb/
-├── esp32_mesh_network/             # Wireless mesh nodes & gateway PCBs
-│   ├── schematics/
-│   └── pcb/
-├── ESP32_Smart_Plug_Report.pdf     # Project report
-└── README.md
+## Project Files
+
+This folder contains:
+
+- ESP32 Smart Plug schematics and PCB files (`esp32_smart_plug/`)
+- ESP32 Mesh Network schematics and PCB files (`esp32_mesh_network/`)
+- Project Report (`ESP32_Smart_Plug_Report.pdf`)
+- Assets folder (`assets/`)
+
+## Learning Outcomes
+
+- 2-layer PCB layout and routing
+- Schematic capture and component placement
+- Design Rule Check (DRC) verification
+- Automated EDA workflow with Agent-EDA and Freerouting
+- Embedded hardware development for IoT
+
+This project was developed as part of my Electronics and Communication Engineering (ECE) learning and is intended for educational and internship portfolio purposes.
