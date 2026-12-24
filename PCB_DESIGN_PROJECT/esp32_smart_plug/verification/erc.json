@@ -1,0 +1,61 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T06:34:48",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/cd6f48d9-edef-41da-875d-d283752e82b0",
+            "violations": []
+        },
+        {
+            "path": "/mcu/",
+            "uuid_path": "/cd6f48d9-edef-41da-875d-d283752e82b0/306f912b-70ff-4af6-b73e-0265d318d041",
+            "violations": []
+        },
+        {
+            "path": "/power_supply/",
+            "uuid_path": "/cd6f48d9-edef-41da-875d-d283752e82b0/c9bf4de9-4fe7-4a4c-a369-7f740a66ac7f",
+            "violations": []
+        },
+        {
+            "path": "/power_meter/",
+            "uuid_path": "/cd6f48d9-edef-41da-875d-d283752e82b0/63c755bf-0504-49dd-b347-e99bf17d5180",
+            "violations": []
+        },
+        {
+            "path": "/relay_control/",
+            "uuid_path": "/cd6f48d9-edef-41da-875d-d283752e82b0/884fbca1-cc42-4063-8f38-4c3c82d23701",
+            "violations": []
+        },
+        {
+            "path": "/ac_safety/",
+            "uuid_path": "/cd6f48d9-edef-41da-875d-d283752e82b0/134eb756-d854-4607-8e89-c7589d5f32c8",
+            "violations": []
+        }
+    ],
+    "source": "esp32_smart_plug.kicad_sch"
+}

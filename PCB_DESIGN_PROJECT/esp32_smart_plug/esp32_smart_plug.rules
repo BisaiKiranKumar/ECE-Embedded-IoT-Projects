@@ -1,0 +1,49 @@
+
+(rules PCB esp32_smart_plug.dsn
+  (snapAngle 
+    fortyfive_degree
+  )
+  (rule
+    (width 200.0)
+    (clearance 200.0)
+    (clearance 100.0 (type smd_to_turn_gap))
+    (clearance 50.0 (type smd))
+    (clearance 250.0 (type "board_edge"))
+  )
+  (padstack "Via[0-1]_600:300_um"
+    (shape
+      (circle F.Cu 600.0 0.0 0.0)
+    )
+    (shape
+      (circle B.Cu 600.0 0.0 0.0)
+    )
+    (attach off)
+  )
+  (via 
+    "Via[0-1]_600:300_um" "Via[0-1]_600:300_um" default
+  )
+  (viaRule
+    default "Via[0-1]_600:300_um"
+  )
+  (viaRule
+    default "Via[0-1]_600:300_um"
+  )
+  (class default
+    GND "Net-(U1-EN)" "3V3" +5V "Net-(U4-IP)" "Net-(U4-IN)" "/METER_GND" "Net-(U4-VP)"
+    "Net-(U5-EN1)" "Net-(D1-A)" "Net-(D2-A)" "Net-(J2-Pin_1)" "/AC_L_FUSED" "Net-(J1-Pin_2)" "Net-(J1-Pin_3)" "/AC_N"
+    "/AC_L_OUT" "unconnected-(K1-Pad4)" "Net-(Q1-B)" "Net-(U1-IO0)" "Net-(U1-TXD0{slash}IO1)" "Net-(U1-RXD0{slash}IO3)" "/RELAY_CTRL" "/LED_CTRL"
+    "Net-(R8-Pad2)" "Net-(R10-Pad1)" "Net-(R10-Pad2)" "Net-(R11-Pad2)" "Net-(R12-Pad2)" "Net-(U4-SEL)" "unconnected-(U1-IO16-Pad27)" "unconnected-(U1-IO15-Pad23)"
+    "unconnected-(U1-IO35-Pad7)" "unconnected-(U1-IO14-Pad13)" "unconnected-(U1-NC-Pad32)" "unconnected-(U1-IO26-Pad11)" "unconnected-(U1-IO4-Pad26)" "unconnected-(U1-IO5-Pad29)" "unconnected-(U1-NC-Pad18)" "unconnected-(U1-SENSOR_VN-Pad5)"
+    "unconnected-(U1-NC-Pad20)" "unconnected-(U1-IO2-Pad24)" "/SEL_ISO" "unconnected-(U1-IO12-Pad14)" "unconnected-(U1-NC-Pad22)" "unconnected-(U1-IO13-Pad16)" "unconnected-(U1-IO25-Pad10)" "unconnected-(U1-IO27-Pad12)"
+    "unconnected-(U1-IO23-Pad37)" "unconnected-(U1-SENSOR_VP-Pad4)" "unconnected-(U1-IO34-Pad6)" "unconnected-(U1-IO33-Pad9)" "/CF_ISO" "unconnected-(U1-IO17-Pad28)" "unconnected-(U1-NC-Pad17)" "unconnected-(U1-NC-Pad19)"
+    "unconnected-(U1-NC-Pad21)" "/CF1_ISO" "Net-(U4-CF)" "Net-(U4-VDD)" "Net-(U4-CF1)" "unconnected-(U5-B3-Pad12)"
+    (clearance_class default)
+    (via_rule default)
+    (rule
+      (width 200.0)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+)
