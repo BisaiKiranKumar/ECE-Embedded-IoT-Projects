@@ -4,7 +4,7 @@ This repository contains my hands-on projects in Embedded Systems, IoT, PCB Desi
 
 ## Projects Included
 
-### ESP32 Home Automation
+### ESP32 Home Automation (`HOME_AUTOMATION_ESP32`)
 - WiFi-based relay control
 - ESP32
 - Arduino IDE
@@ -16,17 +16,11 @@ This repository contains my hands-on projects in Embedded Systems, IoT, PCB Desi
 - Vibration Detection
 - Cable Fault Visualization
 
-### EV ADAS System
+### EV ADAS System (`EV_ADAS_SYSTEM`)
 - STM32
 - Embedded C
 - Vehicle Monitoring
 - Dashboard Development
-
-### Beginner PCB Design Project
-- Schematic Design
-- PCB Layout
-- BOM Creation
-- PCB Visualization
 
 ### Edge AI Based Smart EV Charging Station Optimizer
 - ESP32
@@ -37,6 +31,14 @@ This repository contains my hands-on projects in Embedded Systems, IoT, PCB Desi
 - EV Charging Optimization
 - Wokwi Simulation
 
+### ESP32 PCB Design Projects (`PCB_DESIGN_PROJECT`)
+- ESP32 Smart Plug (AC-to-DC power control & metering PCB)
+- ESP32 Mesh Network (wireless mesh gateway & sensor node PCBs)
+- 2-layer PCB layout & DRC verification
+- Agent-EDA (Ubuntu Linux)
+- KiCad 10
+- Freerouting
+
 ## Technologies Used
 
 - Embedded C/C++
@@ -46,7 +48,7 @@ This repository contains my hands-on projects in Embedded Systems, IoT, PCB Desi
 - ESP32
 - ESP8266
 - STM32
-- PCB Design
+- PCB Design (KiCad 10, Agent-EDA, Freerouting)
 - Edge AI
 - IoT
 - Git & GitHub
